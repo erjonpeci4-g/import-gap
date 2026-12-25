@@ -22,7 +22,7 @@ nav{display:flex;gap:28px;align-items:center;padding:16px clamp(18px,5vw,72px)}
 nav .st{font-size:27px;margin-right:auto}
 
 #start{min-height:100vh;display:flex;flex-direction:column}
-#start .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding:4vh clamp(18px,8vw,130px) 10vh}
+#start .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding:4vh clamp(18px,5vw,72px) 10vh}
 #start h1{font-size:clamp(50px,9.2vw,150px);max-width:10.5em;text-wrap:balance}
 #start p{font-size:clamp(18px,1.6vw,23px);margin:28px 0 34px;max-width:34em}
 form{display:flex;max-width:760px;position:relative}
@@ -35,7 +35,7 @@ form button:hover{background:#000}
 .finds span{color:var(--soft);white-space:nowrap}
 .also{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:26px;font-size:19px}
 
-main{padding:0 clamp(18px,5vw,72px) 90px;max-width:1500px;margin:auto}
+main{padding:0 clamp(18px,5vw,72px) 90px;max-width:1644px}
 h2{font-size:clamp(34px,4vw,56px);margin:40px 0 10px}
 h3{font-size:25px;margin-bottom:14px}
 .under{color:var(--soft);max-width:46em}
@@ -73,7 +73,7 @@ td.r,th.r{text-align:right;padding-right:0;white-space:nowrap}
 .key{display:flex;gap:24px;margin:8px 0 0;color:var(--soft);font-size:15px}.key i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px}
 .src{color:var(--soft);font-size:15px;margin-top:10px}
 .scroll{overflow-x:auto}
-footer{color:var(--soft);font-size:15px;padding:26px clamp(18px,5vw,72px) 40px;border-top:1px solid var(--line);max-width:1500px;margin:auto}
+footer{color:var(--soft);font-size:15px;padding:26px clamp(18px,5vw,72px) 40px;border-top:1px solid var(--line);max-width:1644px}
 [hidden]{display:none!important}
 @media(max-width:860px){
   nav{gap:18px;flex-wrap:wrap}.cols{grid-template-columns:minmax(0,1fr)}
@@ -146,7 +146,7 @@ sq: {
   how:'Nga çka përbëhen pikët', points:'Pikë', sname:{size:'Sa blihet',steady:'Kërkesë e qëndrueshme',growth:'Rritja',cheap_per_kilo:'Transport i shtrenjtë',exports:'Tashmë shitet jashtë',related:'Mallra të ngjashme shiten jashtë',similar_countries:'E prodhojnë vende të ngjashme',near:'Blihet nga fqinjët'},
   fresh:'Nga vijnë numrat', source:'Burimi', newest:'Më i riu', checked:'Kontrolluar', rows:'Numra', moved:'Numrat e parë dhe ata përfundimtarë', movedT:r=>`Agjencia i publikon muajt së pari dhe i korrigjon më vonë. Për ${r[0]} muajt dhanë ${bn(r[1])} miliardë euro, kurse viti përfundimtar thotë ${bn(r[2])} miliardë.`,
   foot:'Pikët tregojnë ku takohen kërkesa dhe shenjat e aftësisë vendore. Ato nuk dinë asgjë për kostot, njohuritë ose lejet e tua dhe nuk janë këshillë investimi.', credit:'Për importet e zëvendësueshme në Kosovë punoi së pari FLOSSK me projektin MERIKS.'}}
-let D, lang = localStorage.gapLang || 'en', T = W[lang], view = {sort: 'fit', kind: '', shown: 50}
+let D, lang = new URLSearchParams(location.search).get('lang') || localStorage.gapLang || 'en', T = W[lang], view = {sort: 'fit', kind: '', shown: 50}
 const app = document.getElementById('app'), $ = s => app.querySelector(s)
 const esc = t => String(t).replace(/[&<>"]/g, c => `&#${c.charCodeAt()};`)
 const loc = () => lang === 'sq' ? 'de-DE' : 'en-GB'   // Albanian writes 1.234,5 like German

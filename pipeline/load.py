@@ -7,11 +7,10 @@ create schema if not exists raw;
 create table if not exists raw.trade (source text, part text, mark text, reporter text, partner text, product text,
   flow text, measure text, period text, value double precision);
 create index if not exists trade_file on raw.trade (source, part, mark);
-drop table if exists raw.checks cascade;
-create table raw.checks (n serial, at timestamptz, source text, part text, status text, mark text, rows int,
+create table if not exists raw.checks (n serial, at timestamptz, source text, part text, status text, mark text, rows int,
   url text, site_date text, seconds float, why text);
-drop table if exists raw.contracts cascade;
-create table raw.contracts (source text, what text, owner text, site text, terms text);
+create table if not exists raw.contracts (source text, what text, owner text, site text, terms text);
+truncate raw.checks, raw.contracts restart identity;
 """
 
 

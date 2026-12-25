@@ -1,0 +1,3477 @@
+{
+ "note": "Real results from the pipeline, 2026-12-25. Misses are included.",
+ "total_2025_eur": 7055838509,
+ "years": [
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "signals": [
+  "size",
+  "steady",
+  "growth",
+  "cheap_per_kilo",
+  "exports",
+  "related",
+  "similar_countries",
+  "near"
+ ],
+ "points": [
+  8,
+  14,
+  11,
+  7,
+  38,
+  0,
+  15,
+  7
+ ],
+ "best": [
+  {
+   "id": "2202",
+   "en": "Soft drinks and energy drinks",
+   "sq": "Pije joalkoolike dhe energjike",
+   "text": "Waters, incl. mineral waters and aerated waters, containing added sugar or other sweetening matter or flavoured, and other non-alcoholic beverages (excl. fruit or vegetable juices and milk)",
+   "kind": "food",
+   "out": null,
+   "size": 99502553,
+   "eur": [
+    38796869,
+    41740347,
+    40336405,
+    42145957,
+    45992291,
+    42503713,
+    50348423,
+    52959959,
+    53244627,
+    55445567,
+    54278764,
+    81067939,
+    94179664,
+    99051825,
+    97382579,
+    102073254
+   ],
+   "kg": [
+    86664833,
+    84099950,
+    83593935,
+    91235905,
+    100163034,
+    97991637,
+    105267113,
+    110507225,
+    115453740,
+    115128402,
+    113641424,
+    153242167,
+    154758378,
+    151194643,
+    148070424,
+    147307009
+   ],
+   "sold": [
+    2577633,
+    4048569,
+    5566836,
+    6978469,
+    7355317,
+    8252792,
+    9153399,
+    11330813,
+    12933304,
+    14125659,
+    16136572,
+    21377318,
+    24387785,
+    34310494,
+    46815073,
+    53929003
+   ],
+   "price": [
+    0.448,
+    0.496,
+    0.483,
+    0.462,
+    0.459,
+    0.434,
+    0.478,
+    0.479,
+    0.461,
+    0.482,
+    0.478,
+    0.529,
+    0.609,
+    0.655,
+    0.658,
+    0.693
+   ],
+   "agency": 102073000,
+   "sellers": [
+    [
+     "MK",
+     0.2232,
+     0.48
+    ],
+    [
+     "AT",
+     0.1944,
+     2.11
+    ],
+    [
+     "XS",
+     0.137,
+     0.56
+    ],
+    [
+     "BG",
+     0.1365,
+     0.39
+    ],
+    [
+     "AL",
+     0.0608,
+     0.7
+    ],
+    [
+     "SI",
+     0.0421,
+     1.25
+    ]
+   ],
+   "fine": [
+    [
+     "220210",
+     "Waters, incl. mineral and aerated, with added sugar, sweetener or flavour, for direct consumption as a beverage",
+     78899239,
+     0.62
+    ],
+    [
+     "220299",
+     "Non-alcoholic beverages (excl. water, fruit or vegetable juices, milk and beer)",
+     20081406,
+     0.91
+    ],
+    [
+     "220291",
+     "Non-alcoholic beer <= 0.5% vol alc",
+     521908,
+     1.03
+    ]
+   ],
+   "mirror": [
+    78045802,
+    82665432
+   ],
+   "now": [
+    85527012,
+    90047585
+   ],
+   "grown": null,
+   "made": null,
+   "place": 1,
+   "score": 86.6,
+   "places": [
+    0.993,
+    0.826,
+    0.355,
+    0.887,
+    0.995,
+    0.631,
+    0.851,
+    0.908
+   ],
+   "growth": 0.0915,
+   "steady": 0.856,
+   "related": 18955586,
+   "makers": [
+    "MK",
+    "GE"
+   ],
+   "near": 0.4298
+  },
+  {
+   "id": "3214",
+   "en": "Putty, fillers and sealants",
+   "sq": "Stuko dhe silikona",
+   "text": "Glaziers' putty, grafting putty, resin cements, caulking compounds and other mastics; painters' fillings; non-refractory surfacing preparations for façades, indoor walls, floors, ceilings or the like",
+   "kind": "chemistry",
+   "out": null,
+   "size": 28848085,
+   "eur": [
+    12452873,
+    14437082,
+    14239588,
+    14280973,
+    14202271,
+    15596837,
+    17404973,
+    19194320,
+    19965113,
+    19130145,
+    19573212,
+    24564943,
+    26284764,
+    28100363,
+    29022925,
+    29420967
+   ],
+   "kg": [
+    53476758,
+    59565048,
+    61457322,
+    63140617,
+    56538305,
+    57327355,
+    62014774,
+    68702309,
+    68082232,
+    61499365,
+    69509670,
+    80439301,
+    72397420,
+    73714343,
+    67898500,
+    67315163
+   ],
+   "sold": [
+    140909,
+    272542,
+    518156,
+    621106,
+    463830,
+    685765,
+    782554,
+    1194469,
+    1275361,
+    1624824,
+    2464200,
+    3879296,
+    5580040,
+    6754110,
+    7996094,
+    8368482
+   ],
+   "price": [
+    0.233,
+    0.242,
+    0.232,
+    0.226,
+    0.251,
+    0.272,
+    0.281,
+    0.279,
+    0.293,
+    0.311,
+    0.282,
+    0.305,
+    0.363,
+    0.381,
+    0.427,
+    0.437
+   ],
+   "agency": 29421000,
+   "sellers": [
+    [
+     "AL",
+     0.2644,
+     0.24
+    ],
+    [
+     "MK",
+     0.1555,
+     0.22
+    ],
+    [
+     "SI",
+     0.0927,
+     1.02
+    ],
+    [
+     "TR",
+     0.081,
+     2.01
+    ],
+    [
+     "DE",
+     0.0791,
+     2.78
+    ],
+    [
+     "XS",
+     0.0647,
+     0.44
+    ]
+   ],
+   "fine": [
+    [
+     "321490",
+     "Non-refractory surfacing preparations for facades, inside walls, floors, ceilings and the like",
+     19372860,
+     0.29
+    ],
+    [
+     "321410",
+     "Glaziers' putty, grafting putty, resin cements, caulking compounds and other mastics; painters' fillings",
+     9475225,
+     2.45
+    ]
+   ],
+   "mirror": [
+    23397134,
+    26274615
+   ],
+   "now": [
+    25065218,
+    25484701
+   ],
+   "grown": null,
+   "made": [
+    [
+     "2030",
+     2023
+    ]
+   ],
+   "place": 2,
+   "score": 85.3,
+   "places": [
+    0.906,
+    0.913,
+    0.271,
+    0.939,
+    0.962,
+    0.226,
+    0.851,
+    0.92
+   ],
+   "growth": 0.0711,
+   "steady": 0.894,
+   "related": 1679779,
+   "makers": [
+    "AL",
+    "MK"
+   ],
+   "near": 0.5253
+  },
+  {
+   "id": "9403",
+   "en": "Furniture",
+   "sq": "Mobilie",
+   "text": "Furniture and parts thereof, n.e.s. (excl. seats and medical, surgical, dental or veterinary furniture)",
+   "kind": "home",
+   "out": null,
+   "size": 50376058,
+   "eur": [
+    24682146,
+    25876143,
+    21211679,
+    23273215,
+    22158243,
+    24374367,
+    27354248,
+    24628246,
+    30339843,
+    29526520,
+    21936865,
+    35195641,
+    39587360,
+    44516115,
+    45799500,
+    60812559
+   ],
+   "kg": [
+    17925172,
+    17853595,
+    15305385,
+    15158722,
+    14744261,
+    15065454,
+    16915466,
+    15587070,
+    16647381,
+    16793332,
+    12790919,
+    19379140,
+    17366599,
+    17649152,
+    19885662,
+    25155838
+   ],
+   "sold": [
+    933300,
+    936047,
+    1538151,
+    1506458,
+    2097135,
+    2743696,
+    4601636,
+    5956753,
+    8388962,
+    10286788,
+    13378130,
+    19197857,
+    25119185,
+    32498928,
+    43834963,
+    48890580
+   ],
+   "price": [
+    1.377,
+    1.449,
+    1.386,
+    1.535,
+    1.503,
+    1.618,
+    1.617,
+    1.58,
+    1.822,
+    1.758,
+    1.715,
+    1.816,
+    2.28,
+    2.522,
+    2.303,
+    2.417
+   ],
+   "agency": 60813000,
+   "sellers": [
+    [
+     "TR",
+     0.3258,
+     2.09
+    ],
+    [
+     "CN",
+     0.2897,
+     2.01
+    ],
+    [
+     "IT",
+     0.065,
+     5.18
+    ],
+    [
+     "ES",
+     0.0588,
+     15.8
+    ],
+    [
+     "PL",
+     0.0498,
+     2.57
+    ],
+    [
+     "DE",
+     0.0359,
+     2.45
+    ]
+   ],
+   "fine": [
+    [
+     "940360",
+     "Wooden furniture (excl. for offices, kitchens and bedrooms, and seats)",
+     14657240,
+     2.74
+    ],
+    [
+     "940320",
+     "Metal furniture (excl. for offices, seats and medical, surgical, dental or veterinary furniture)",
+     10583878,
+     2.87
+    ],
+    [
+     "940350",
+     "Wooden furniture for bedrooms (excl. seats)",
+     9627070,
+     1.69
+    ],
+    [
+     "940399",
+     "Parts of furniture, not of wood, n.e.s. (excl. of seats or medical, surgical, dental or veterinary furniture)",
+     5436694,
+     2.64
+    ],
+    [
+     "940370",
+     "Furniture of plastics (excl. medical, dental, surgical or veterinary, and seats)",
+     4943091,
+     2.42
+    ]
+   ],
+   "mirror": [
+    31970870,
+    33611518
+   ],
+   "now": [
+    51087752,
+    47908749
+   ],
+   "grown": null,
+   "made": [
+    [
+     "3100",
+     2022
+    ]
+   ],
+   "place": 3,
+   "score": 84.4,
+   "places": [
+    0.972,
+    0.595,
+    0.682,
+    0.614,
+    0.993,
+    0.911,
+    0.941,
+    0.661
+   ],
+   "growth": 0.1604,
+   "steady": 0.779,
+   "related": 72777065,
+   "makers": [
+    "AL",
+    "BA",
+    "MD"
+   ],
+   "near": 0.069
+  },
+  {
+   "id": "7308",
+   "en": "Steel structures, doors and frames",
+   "sq": "Konstruksione, dyer dhe korniza çeliku",
+   "text": "Structures and parts of structures \"e.g., bridges and bridge-sections, lock-gates, towers, lattice masts, roofs, roofing frameworks, doors and windows and their frames and thresholds for doors, shutters, balustrades, pillars and columns\", of iron or steel; plates, rods, angles, shapes, sections, tubes and the like, prepared for use in structures, of iron or steel (excl. prefabricated buildings of heading 9406)",
+   "kind": "metal",
+   "out": null,
+   "size": 42947178,
+   "eur": [
+    16158725,
+    21520146,
+    23865829,
+    19402709,
+    16718124,
+    21606247,
+    24418314,
+    24403973,
+    24035811,
+    23997236,
+    31843093,
+    29753561,
+    30481299,
+    35174452,
+    41063512,
+    52603569
+   ],
+   "kg": [
+    13580827,
+    15834267,
+    16539902,
+    12744024,
+    10304046,
+    13967763,
+    19278339,
+    17819377,
+    18434407,
+    21384292,
+    26197075,
+    20942581,
+    15899995,
+    19269147,
+    25605889,
+    31854769
+   ],
+   "sold": [
+    166751,
+    474818,
+    238244,
+    859832,
+    1461154,
+    2662688,
+    2407540,
+    2385912,
+    3680904,
+    5606265,
+    9761350,
+    11420810,
+    19156920,
+    24225516,
+    35582165,
+    36936931
+   ],
+   "price": [
+    1.19,
+    1.359,
+    1.443,
+    1.522,
+    1.622,
+    1.547,
+    1.267,
+    1.37,
+    1.304,
+    1.122,
+    1.216,
+    1.421,
+    1.917,
+    1.825,
+    1.604,
+    1.651
+   ],
+   "agency": 52604000,
+   "sellers": [
+    [
+     "TR",
+     0.2213,
+     1.88
+    ],
+    [
+     "AL",
+     0.2093,
+     1.66
+    ],
+    [
+     "GR",
+     0.1525,
+     2.3
+    ],
+    [
+     "IT",
+     0.1225,
+     1.52
+    ],
+    [
+     "DE",
+     0.0414,
+     1.69
+    ],
+    [
+     "CH",
+     0.0395,
+     1.0
+    ]
+   ],
+   "fine": [
+    [
+     "730890",
+     "Structures and parts of structures, of iron or steel, n.e.s. (excl. bridges and bridge-sections, towers and lattice masts, doors and windows and their frames, thresholds for doors, props and similar equipment for scaffolding, shuttering, propping or pit-propping)",
+     31845962,
+     1.74
+    ],
+    [
+     "730840",
+     "Equipment for scaffolding, shuttering, propping or pit-propping (excl. composite sheetpiling products and formwork panels for poured-in-place concrete, which have the characteristics of moulds)",
+     6614611,
+     1.19
+    ],
+    [
+     "730830",
+     "Doors, windows and their frames and thresholds for doors, of iron or steel",
+     4079824,
+     2.63
+    ],
+    [
+     "730820",
+     "Towers and lattice masts, of iron or steel",
+     302532,
+     1.93
+    ],
+    [
+     "730810",
+     "Bridges and bridge-sections, of iron or steel",
+     104248,
+     3.33
+    ]
+   ],
+   "mirror": [
+    33363404,
+    39584246
+   ],
+   "now": [
+    41461826,
+    64263237
+   ],
+   "grown": null,
+   "made": [
+    [
+     "2511",
+     2023
+    ]
+   ],
+   "place": 4,
+   "score": 83.3,
+   "places": [
+    0.96,
+    0.621,
+    0.494,
+    0.722,
+    0.991,
+    0.906,
+    0.851,
+    0.859
+   ],
+   "growth": 0.1185,
+   "steady": 0.787,
+   "related": 66356127,
+   "makers": [
+    "AL",
+    "BA"
+   ],
+   "near": 0.3134
+  },
+  {
+   "id": "9401",
+   "en": "Chairs, sofas and seats",
+   "sq": "Karrige, divane dhe ulëse",
+   "text": "Seats, whether or not convertible into beds, and parts thereof, n.e.s. (excl. medical, surgical, dental or veterinary of heading 9402)",
+   "kind": "home",
+   "out": null,
+   "size": 29320235,
+   "eur": [
+    10807256,
+    11356338,
+    9479369,
+    9242401,
+    10687637,
+    12690751,
+    13766955,
+    13634098,
+    16965859,
+    17809418,
+    15311361,
+    23929845,
+    27695061,
+    25114632,
+    28974584,
+    33871488
+   ],
+   "kg": [
+    4533466,
+    4719100,
+    3910774,
+    3766416,
+    4147497,
+    4580120,
+    5165927,
+    5026964,
+    6002822,
+    6113489,
+    5530834,
+    8008104,
+    7892409,
+    7103102,
+    8288495,
+    9890730
+   ],
+   "sold": [
+    245432,
+    279054,
+    153400,
+    180179,
+    332854,
+    505604,
+    1198680,
+    998567,
+    1305479,
+    2090104,
+    2403750,
+    4476996,
+    6446977,
+    6441778,
+    7421709,
+    7254870
+   ],
+   "price": [
+    2.384,
+    2.406,
+    2.424,
+    2.454,
+    2.577,
+    2.771,
+    2.665,
+    2.712,
+    2.826,
+    2.913,
+    2.768,
+    2.988,
+    3.509,
+    3.536,
+    3.496,
+    3.425
+   ],
+   "agency": 33871000,
+   "sellers": [
+    [
+     "CN",
+     0.3516,
+     3.4
+    ],
+    [
+     "TR",
+     0.3305,
+     3.2
+    ],
+    [
+     "AL",
+     0.0867,
+     3.02
+    ],
+    [
+     "IT",
+     0.0566,
+     11.14
+    ],
+    [
+     "MK",
+     0.0197,
+     2.93
+    ],
+    [
+     "XS",
+     0.0192,
+     3.21
+    ]
+   ],
+   "fine": [
+    [
+     "940161",
+     "Upholstered seats, with wooden frames (excl. convertible into beds)",
+     12544203,
+     3.78
+    ],
+    [
+     "940180",
+     "Seats, n.e.s.",
+     5394414,
+     2.7
+    ],
+    [
+     "940171",
+     "Upholstered seats, with metal frames (excl. seats for aircraft or motor vehicles, swivel seats with variable height adjustments and medical, dental or surgical furniture)",
+     4642481,
+     4.18
+    ],
+    [
+     "940139",
+     "Swivel seats with variable height adjustments (excl. of wood, and medical, surgical, dental or veterinary, and barbers' chairs)",
+     2025199,
+     4.67
+    ],
+    [
+     "940179",
+     "Seats, with metal frames (excl. upholstered, swivel seats with variable height adjustments and medical, dental or surgical furniture)",
+     1844136,
+     3.85
+    ]
+   ],
+   "mirror": [
+    17779526,
+    17603789
+   ],
+   "now": [
+    28546608,
+    30568375
+   ],
+   "grown": null,
+   "made": [
+    [
+     "3100",
+     2022
+    ]
+   ],
+   "place": 5,
+   "score": 82.9,
+   "places": [
+    0.911,
+    0.831,
+    0.372,
+    0.522,
+    0.953,
+    0.955,
+    0.986,
+    0.746
+   ],
+   "growth": 0.0953,
+   "steady": 0.857,
+   "related": 107479103,
+   "makers": [
+    "AL",
+    "MK",
+    "BA",
+    "MD"
+   ],
+   "near": 0.1435
+  },
+  {
+   "id": "3921",
+   "en": "Foam and laminated plastic sheets",
+   "sq": "Pllaka plastike shkumë dhe të laminuara",
+   "text": "Plates, sheets, film, foil and strip, of plastics, reinforced, laminated, supported or similarly combined with other materials, or of cellular plastic, unworked or merely surface-worked or merely cut into squares or rectangles (excl. self-adhesive products, floor, wall and ceiling coverings of heading 3918)",
+   "kind": "plastic",
+   "out": null,
+   "size": 25278001,
+   "eur": [
+    4272328,
+    5254217,
+    5542648,
+    6909208,
+    6373040,
+    7140223,
+    9461129,
+    11844362,
+    11002203,
+    10420188,
+    10559647,
+    21693124,
+    23020229,
+    23258801,
+    26800032,
+    25775170
+   ],
+   "kg": [
+    1910100,
+    2591062,
+    2482078,
+    3378768,
+    3022181,
+    3269460,
+    4360822,
+    5255923,
+    5103979,
+    4819419,
+    5002005,
+    8475979,
+    7920771,
+    9224929,
+    10884489,
+    11548806
+   ],
+   "sold": [
+    282766,
+    825240,
+    1786487,
+    3540496,
+    3663408,
+    5023906,
+    5037679,
+    6316992,
+    7379299,
+    7996640,
+    7969691,
+    13696129,
+    28081907,
+    20095244,
+    24019671,
+    17825777
+   ],
+   "price": [
+    2.237,
+    2.028,
+    2.233,
+    2.045,
+    2.109,
+    2.184,
+    2.17,
+    2.254,
+    2.156,
+    2.162,
+    2.111,
+    2.559,
+    2.906,
+    2.521,
+    2.462,
+    2.232
+   ],
+   "agency": 25775000,
+   "sellers": [
+    [
+     "TR",
+     0.2423,
+     2.53
+    ],
+    [
+     "MK",
+     0.1908,
+     2.18
+    ],
+    [
+     "DE",
+     0.123,
+     3.04
+    ],
+    [
+     "IT",
+     0.0728,
+     2.98
+    ],
+    [
+     "BA",
+     0.0688,
+     1.75
+    ],
+    [
+     "CN",
+     0.0567,
+     1.71
+    ]
+   ],
+   "fine": [
+    [
+     "392190",
+     "Plates, sheets, film, foil and strip, of plastics, reinforced, laminated, supported or similarly combined with other materials, unworked or merely surface-worked or merely cut into squares or rectangles (excl. of cellular plastic; self-adhesive products, floor, wall and ceiling coverings of heading 3918)",
+     12812802,
+     2.74
+    ],
+    [
+     "392113",
+     "Plates, sheets, film, foil and strip, of cellular polyurethanes, unworked or merely surface-worked or merely cut into squares or rectangles (excl. self-adhesive products, floor, wall and ceiling coverings of heading 3918 and sterile surgical or dental adhesion barriers of subheading 3006.10.30)",
+     7066602,
+     1.86
+    ],
+    [
+     "392111",
+     "Plates, sheets, film, foil and strip, of cellular polymers of styrene, unworked or merely surface-worked or merely cut into squares or rectangles (excl. self-adhesive products, floor, wall and ceiling coverings of heading 3918 and sterile surgical or dental adhesion barriers of subheading 3006.10.30)",
+     3554319,
+     2.51
+    ],
+    [
+     "392119",
+     "Plates, sheets, film, foil and strip, of cellular plastic, unworked or merely surface-worked or merely cut into squares or rectangles (excl.those of polymers of styrene, vinyl chloride, polyurethanes and regenerated cellulose, self-adhesive products, floor, wall and ceiling coverings of heading 3918 and sterile surgical or dental adhesion barriers of subheading 3006.10.30)",
+     1197222,
+     4.17
+    ],
+    [
+     "392112",
+     "Plates, sheets, film, foil and strip, of cellular polymers of vinyl chloride, unworked or merely surface-worked or merely cut into squares or rectangles (excl. self-adhesive products, floor, wall and ceiling coverings of heading 3918 and sterile surgical or dental adhesion barriers of subheading 3006.10.30)",
+     476661,
+     1.37
+    ]
+   ],
+   "mirror": [
+    21429553,
+    22228315
+   ],
+   "now": [
+    21588572,
+    22951338
+   ],
+   "grown": null,
+   "made": [
+    [
+     "2221",
+     2023
+    ]
+   ],
+   "place": 6,
+   "score": 82.8,
+   "places": [
+    0.889,
+    0.92,
+    0.454,
+    0.616,
+    0.986,
+    0.92,
+    0.668,
+    0.854
+   ],
+   "growth": 0.1112,
+   "steady": 0.9,
+   "related": 95402771,
+   "makers": [
+    "MK"
+   ],
+   "near": 0.3069
+  },
+  {
+   "id": "3925",
+   "en": "Plastic windows, doors and shutters",
+   "sq": "Dritare, dyer dhe roleta plastike",
+   "text": "Builders' ware of plastics, n.e.s.",
+   "kind": "plastic",
+   "out": null,
+   "size": 10019987,
+   "eur": [
+    4757917,
+    5866714,
+    6254578,
+    5871196,
+    5897505,
+    5280304,
+    6109202,
+    7011637,
+    6213097,
+    5501336,
+    6079241,
+    7193399,
+    7907896,
+    10027225,
+    9697232,
+    10335505
+   ],
+   "kg": [
+    1956947,
+    2494692,
+    2540004,
+    2318665,
+    2466985,
+    1816206,
+    2244546,
+    2471352,
+    2167182,
+    1893400,
+    1919487,
+    2234050,
+    1979035,
+    2348502,
+    2820444,
+    3396402
+   ],
+   "sold": [
+    717979,
+    1059961,
+    2250893,
+    4040134,
+    2497306,
+    4029323,
+    5388397,
+    7584522,
+    11133741,
+    16551329,
+    21298368,
+    29627541,
+    49636988,
+    54326715,
+    51014318,
+    55659109
+   ],
+   "price": [
+    2.431,
+    2.352,
+    2.462,
+    2.532,
+    2.391,
+    2.907,
+    2.722,
+    2.837,
+    2.867,
+    2.906,
+    3.167,
+    3.22,
+    3.996,
+    4.27,
+    3.438,
+    3.043
+   ],
+   "agency": 10335000,
+   "sellers": [
+    [
+     "TR",
+     0.169,
+     2.35
+    ],
+    [
+     "DE",
+     0.1669,
+     7.75
+    ],
+    [
+     "CN",
+     0.1271,
+     1.64
+    ],
+    [
+     "PL",
+     0.0971,
+     4.34
+    ],
+    [
+     "MK",
+     0.0752,
+     7.04
+    ],
+    [
+     "XS",
+     0.053,
+     2.72
+    ]
+   ],
+   "fine": [
+    [
+     "392590",
+     "Building elements for the manufacture of floors, walls, partition walls, ceilings, roofs, etc., of plastics; gutters and accessories of plastics; railings, fences and similar barriers, of plastics; large shelves, for assembly and permanent installation in shops, workshops, etc., of plastics; architectural ornaments, e.g. friezes, of plastics; fittings and similar products for permanent mounting on buildings, of plastics",
+     8073842,
+     3.5
+    ],
+    [
+     "392530",
+     "Shutters, blinds, incl. Venetian blinds, and similar articles and parts thereof, of plastics (excl. fittings and similar articles)",
+     797592,
+     4.14
+    ],
+    [
+     "392520",
+     "Doors, windows and their frames and thresholds for doors, of plastics",
+     638937,
+     3.24
+    ],
+    [
+     "392510",
+     "Reservoirs, tanks, vats and similar containers, of plastics, with a capacity of > 300 l",
+     509616,
+     3.26
+    ]
+   ],
+   "mirror": [
+    7578701,
+    7991417
+   ],
+   "now": [
+    8845377,
+    9107212
+   ],
+   "grown": null,
+   "made": null,
+   "place": 7,
+   "score": 82.4,
+   "places": [
+    0.708,
+    0.656,
+    0.529,
+    0.518,
+    1.0,
+    0.899,
+    0.986,
+    0.762
+   ],
+   "growth": 0.1238,
+   "steady": 0.796,
+   "related": 62382954,
+   "makers": [
+    "AL",
+    "MK",
+    "BA",
+    "MD"
+   ],
+   "near": 0.1691
+  },
+  {
+   "id": "7306",
+   "en": "Welded steel pipes",
+   "sq": "Gypa çeliku të salduar",
+   "text": "Tubes, pipes and hollow profiles \"e.g., open seam or welded, riveted or similarly closed\", of iron or steel (excl. of cast iron, seamless tubes and pipes and tubes having internal and external circular cross-sections and an external diameter of > 406,4 mm)",
+   "kind": "metal",
+   "out": null,
+   "size": 10922056,
+   "eur": [
+    4703032,
+    4471600,
+    4827377,
+    7972380,
+    4881291,
+    3905799,
+    5367626,
+    4819909,
+    6087792,
+    6915312,
+    6618901,
+    12195218,
+    13316821,
+    10795348,
+    11433671,
+    10537148
+   ],
+   "kg": [
+    7340746,
+    5679359,
+    6549755,
+    9452846,
+    6208183,
+    5842120,
+    7846762,
+    6569953,
+    7214517,
+    9380820,
+    8678275,
+    10493569,
+    10703472,
+    9919958,
+    11726302,
+    12105179
+   ],
+   "sold": [
+    4611057,
+    4818691,
+    7132244,
+    7533677,
+    7814147,
+    6709571,
+    7871630,
+    10683250,
+    13012553,
+    11881669,
+    20075055,
+    36916180,
+    42805002,
+    38315283,
+    30368106,
+    26326345
+   ],
+   "price": [
+    0.641,
+    0.787,
+    0.737,
+    0.843,
+    0.786,
+    0.669,
+    0.684,
+    0.734,
+    0.844,
+    0.737,
+    0.763,
+    1.162,
+    1.244,
+    1.088,
+    0.975,
+    0.87
+   ],
+   "agency": 10537000,
+   "sellers": [
+    [
+     "TR",
+     0.4813,
+     0.81
+    ],
+    [
+     "MK",
+     0.2047,
+     0.82
+    ],
+    [
+     "IT",
+     0.0947,
+     1.75
+    ],
+    [
+     "DE",
+     0.0527,
+     2.22
+    ],
+    [
+     "HU",
+     0.0364,
+     2.54
+    ],
+    [
+     "CN",
+     0.0321,
+     1.62
+    ]
+   ],
+   "fine": [
+    [
+     "730661",
+     "Tubes and pipes and hollow profiles, welded, of square or rectangular cross-section, of iron or steel",
+     6351747,
+     0.87
+    ],
+    [
+     "730630",
+     "Tubes, pipes and hollow profiles, welded, of circular cross-section, of iron or non-alloy steel (excl. products having internal and external circular cross-sections and an external diameter of > 406,4 mm, or line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used in drilling for oil or gas)",
+     3051678,
+     1.09
+    ],
+    [
+     "730690",
+     "Tubes, pipes and hollow profiles \"e.g., open seam, riveted or similarly closed\", of iron or steel (excl. of cast iron, seamless or welded tubes and pipes and tubes and pipes having internal and external circular cross-sections and an external diameter of > 406,4 mm)",
+     1035881,
+     1.04
+    ],
+    [
+     "730640",
+     "Tubes, pipes and hollow profiles, welded, of circular cross-section, of stainless steel (excl. products having internal and external circular cross-sections and an external diameter of > 406,4 mm, and products of a kind used for oil or gas pipelines or of a kind used in drilling for oil or gas)",
+     266909,
+     3.77
+    ],
+    [
+     "730669",
+     "Tubes, pipes and hollow profiles, welded, of non-circular cross-section, of iron or steel (excl. tubes and pipes having internal and external circular cross-sections and an external diameter of > 406,4 mm, line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used in drilling for oil or gas, and tubes and pipes and hollow profiles of square or rectangular cross-section)",
+     157304,
+     2.09
+    ]
+   ],
+   "mirror": [
+    9277434,
+    10097154
+   ],
+   "now": [
+    8714902,
+    8806389
+   ],
+   "grown": null,
+   "made": [
+    [
+     "2420",
+     2023
+    ]
+   ],
+   "place": 8,
+   "score": 81.8,
+   "places": [
+    0.727,
+    0.932,
+    0.106,
+    0.824,
+    0.988,
+    0.908,
+    0.851,
+    0.814
+   ],
+   "growth": 0.0065,
+   "steady": 0.904,
+   "related": 66934419,
+   "makers": [
+    "MK",
+    "MD"
+   ],
+   "near": 0.2254
+  },
+  {
+   "id": "7610",
+   "en": "Aluminium windows, doors and facades",
+   "sq": "Dritare, dyer dhe fasada alumini",
+   "text": "Structures and parts of structures \"e.g., bridges and bridge-sections, towers, lattice masts, pillars and columns, roofs, roofing frameworks, doors and windows and their frames and thresholds for doors, shutters, balustrades\", of aluminium (excl. prefabricated buildings of heading 9406); plates, rods, profiles, tubes and the like, prepared for use in structures, of aluminium",
+   "kind": "metal",
+   "out": null,
+   "size": 11565802,
+   "eur": [
+    2241980,
+    2378690,
+    2199986,
+    5476571,
+    2808861,
+    3242177,
+    5664721,
+    5867530,
+    6435075,
+    5982299,
+    4887298,
+    8828899,
+    10391856,
+    11507554,
+    11339159,
+    11850694
+   ],
+   "kg": [
+    529204,
+    646310,
+    516970,
+    1068940,
+    762936,
+    865989,
+    1387959,
+    1526975,
+    1772122,
+    1593645,
+    1387068,
+    2549659,
+    2054406,
+    2196014,
+    2453174,
+    2676798
+   ],
+   "sold": [
+    607284,
+    1187027,
+    2051135,
+    569072,
+    2811354,
+    7190929,
+    39279213,
+    3167225,
+    6230933,
+    4427135,
+    4697422,
+    15398434,
+    18136626,
+    15262809,
+    28038611,
+    17521749
+   ],
+   "price": [
+    4.237,
+    3.68,
+    4.256,
+    5.123,
+    3.682,
+    3.744,
+    4.081,
+    3.843,
+    3.631,
+    3.754,
+    3.523,
+    3.463,
+    5.058,
+    5.24,
+    4.622,
+    4.427
+   ],
+   "agency": 11851000,
+   "sellers": [
+    [
+     "TR",
+     0.3385,
+     3.35
+    ],
+    [
+     "DE",
+     0.1135,
+     5.81
+    ],
+    [
+     "AL",
+     0.1009,
+     16.02
+    ],
+    [
+     "CN",
+     0.0858,
+     3.52
+    ],
+    [
+     "AT",
+     0.0597,
+     7.53
+    ],
+    [
+     "PL",
+     0.051,
+     8.33
+    ]
+   ],
+   "fine": [
+    [
+     "761090",
+     "Structures and parts of structures, of aluminium, n.e.s., and plates, rods, profiles, tubes and the like, prepared for use in structures, of aluminium, n.e.s. (excl. prefabricated buildings of heading 9406, doors and windows and their frames and thresholds for doors)",
+     9957738,
+     4.32
+    ],
+    [
+     "761010",
+     "Doors, windows and their frames and thresholds for door, of aluminium (excl. door furniture)",
+     1608064,
+     11.84
+    ]
+   ],
+   "mirror": [
+    7034236,
+    10217813
+   ],
+   "now": [
+    10298831,
+    9521687
+   ],
+   "grown": null,
+   "made": [
+    [
+     "2511",
+     2023
+    ]
+   ],
+   "place": 9,
+   "score": 81.8,
+   "places": [
+    0.736,
+    0.718,
+    0.558,
+    0.426,
+    0.984,
+    0.842,
+    0.941,
+    0.748
+   ],
+   "growth": 0.129,
+   "steady": 0.819,
+   "related": 26124788,
+   "makers": [
+    "AL",
+    "MK",
+    "BA"
+   ],
+   "near": 0.1452
+  },
+  {
+   "id": "7314",
+   "en": "Wire mesh and fencing",
+   "sq": "Rrjeta teli dhe rrethoja",
+   "text": "Cloth, incl. endless bands, grill, netting and fencing, of iron or steel wire, expanded metal of iron or steel (excl. woven products of metal fibres of a kind used for cladding, lining or similar purposes)",
+   "kind": "metal",
+   "out": null,
+   "size": 2470068,
+   "eur": [
+    3925302,
+    3563256,
+    1595195,
+    725070,
+    950322,
+    1086003,
+    1084633,
+    1785730,
+    2125496,
+    1424879,
+    1227527,
+    1729742,
+    1634990,
+    2281563,
+    2334827,
+    2793815
+   ],
+   "kg": [
+    6963419,
+    4652494,
+    1824373,
+    765251,
+    879297,
+    1224564,
+    1194017,
+    1899606,
+    2355897,
+    1388523,
+    1143956,
+    1353845,
+    1125205,
+    2041493,
+    1806799,
+    2179255
+   ],
+   "sold": [
+    557576,
+    220080,
+    777239,
+    447209,
+    790322,
+    242396,
+    810193,
+    623685,
+    2052681,
+    3992352,
+    4173210,
+    6778333,
+    15670676,
+    13600563,
+    15323484,
+    19561676
+   ],
+   "price": [
+    0.564,
+    0.766,
+    0.874,
+    0.947,
+    1.081,
+    0.887,
+    0.908,
+    0.94,
+    0.902,
+    1.026,
+    1.073,
+    1.278,
+    1.453,
+    1.118,
+    1.292,
+    1.282
+   ],
+   "agency": 2794000,
+   "sellers": [
+    [
+     "AL",
+     0.4774,
+     1.12
+    ],
+    [
+     "TR",
+     0.2649,
+     1.58
+    ],
+    [
+     "CN",
+     0.0817,
+     1.39
+    ],
+    [
+     "BA",
+     0.0533,
+     0.82
+    ],
+    [
+     "MK",
+     0.0334,
+     0.78
+    ],
+    [
+     "IT",
+     0.0212,
+     1.33
+    ]
+   ],
+   "fine": [
+    [
+     "731449",
+     "Grill, netting and fencing, of iron or steel wire, not welded at the intersection (excl. plated or coated with zinc or coated with plastics)",
+     1237840,
+     1.13
+    ],
+    [
+     "731442",
+     "Grill, netting and fencing, of iron or steel wire, not welded at the intersection, coated with plastics",
+     459907,
+     1.63
+    ],
+    [
+     "731441",
+     "Grill, netting and fencing, of iron or steel wire, not welded at the intersection, plated or coated with zinc",
+     215585,
+     1.4
+    ],
+    [
+     "731420",
+     "Grill, netting and fencing, welded at the intersection, having a mesh size of >= 100 cm², of iron or steel wire with a maximum cross-sectional dimension of >= 3 mm",
+     204157,
+     0.98
+    ],
+    [
+     "731439",
+     "Grill, netting and fencing, of iron or steel wire, welded at the intersection (excl. products of wire with a maximum cross-sectional dimension of >= 3 mm and having a mesh size of >= 100 cm², and grill, netting and fencing plated or coated with zinc)",
+     173322,
+     1.02
+    ]
+   ],
+   "mirror": [
+    1232242,
+    1820312
+   ],
+   "now": [
+    2562230,
+    2519588
+   ],
+   "grown": null,
+   "made": [
+    [
+     "2593",
+     2023
+    ]
+   ],
+   "place": 10,
+   "score": 81.8,
+   "places": [
+    0.301,
+    0.539,
+    0.722,
+    0.774,
+    0.976,
+    0.913,
+    0.986,
+    0.934
+   ],
+   "growth": 0.1729,
+   "steady": 0.759,
+   "related": 82442423,
+   "makers": [
+    "AL",
+    "MK",
+    "BA",
+    "MD"
+   ],
+   "near": 0.5755
+  },
+  {
+   "id": "9404",
+   "en": "Mattresses, pillows and quilts",
+   "sq": "Dyshekë, jastëkë dhe jorganë",
+   "text": "Mattress supports (excl. spring interiors for seats); articles of bedding and similar furnishing, e.g. mattresses, quilts, eiderdowns, cushions, pouffes and pillows, fitted with springs or stuffed or internally filled with any material or of cellular rubber or plastics, whether or not covered (excl. pneumatic or water mattresses and pillows, blankets and covers)",
+   "kind": "home",
+   "out": null,
+   "size": 6827694,
+   "eur": [
+    2428312,
+    2795909,
+    2635608,
+    2867353,
+    3388843,
+    4059410,
+    4171617,
+    4735911,
+    4620438,
+    4199084,
+    3634389,
+    5372617,
+    5308386,
+    5562019,
+    6206097,
+    8714966
+   ],
+   "kg": [
+    1140850,
+    1158763,
+    876195,
+    896564,
+    932940,
+    1110436,
+    1212522,
+    1319355,
+    1243501,
+    1187367,
+    940840,
+    1259453,
+    1026970,
+    1144372,
+    1453541,
+    2014681
+   ],
+   "sold": [
+    297502,
+    144714,
+    132413,
+    110501,
+    178640,
+    254402,
+    303215,
+    581101,
+    1063773,
+    3720214,
+    26630235,
+    123333817,
+    134874720,
+    100391020,
+    30650596,
+    23856019
+   ],
+   "price": [
+    2.129,
+    2.413,
+    3.008,
+    3.198,
+    3.632,
+    3.656,
+    3.44,
+    3.59,
+    3.716,
+    3.536,
+    3.863,
+    4.266,
+    5.169,
+    4.86,
+    4.27,
+    4.326
+   ],
+   "agency": 8715000,
+   "sellers": [
+    [
+     "CN",
+     0.3415,
+     5.16
+    ],
+    [
+     "TR",
+     0.2689,
+     3.63
+    ],
+    [
+     "MK",
+     0.1374,
+     3.55
+    ],
+    [
+     "RO",
+     0.0801,
+     6.66
+    ],
+    [
+     "IT",
+     0.0361,
+     7.65
+    ],
+    [
+     "BG",
+     0.0326,
+     4.78
+    ]
+   ],
+   "fine": [
+    [
+     "940490",
+     "Articles of bedding and similar furnishing, fitted with springs or stuffed or internally filled with any material or of cellular rubber or plastics (excl. mattress supports, mattresses, sleeping bags, pneumatic or water mattresses and pillows, blankets and covers)",
+     2752380,
+     5.36
+    ],
+    [
+     "940429",
+     "Mattresses, fitted with springs or stuffed or internally filled with any material (excl. cellular rubber or plastics, pneumatic or water mattresses and pillows)",
+     2237614,
+     3.29
+    ],
+    [
+     "940421",
+     "Mattresses of cellular rubber or plastics, whether or not covered",
+     937352,
+     6.06
+    ],
+    [
+     "940440",
+     "Quilts, bedspreads, eiderdowns and duvets \"comforters\"",
+     688058,
+     5.07
+    ],
+    [
+     "940410",
+     "Mattress supports for bed frames (excl. spring interiors for seats)",
+     129581,
+     2.68
+    ]
+   ],
+   "mirror": [
+    4499896,
+    4204050
+   ],
+   "now": [
+    7006657,
+    6848176
+   ],
+   "grown": null,
+   "made": null,
+   "place": 11,
+   "score": 81.2,
+   "places": [
+    0.609,
+    0.802,
+    0.541,
+    0.454,
+    0.998,
+    0.901,
+    0.851,
+    0.76
+   ],
+   "growth": 0.1268,
+   "steady": 0.852,
+   "related": 62886011,
+   "makers": [
+    "MK",
+    "BA"
+   ],
+   "near": 0.1668
+  },
+  {
+   "id": "8544",
+   "en": "Electric cables",
+   "sq": "Kabllo elektrike",
+   "text": "Insulated \"incl. enamelled or anodised\" wire, cable \"incl. coaxial cable\" and other insulated electric conductors, whether or not fitted with connectors; optical fibre cables, made up of individually sheathed fibres, whether or not assembled with electric conductors or fitted with connectors",
+   "kind": "machines",
+   "out": null,
+   "size": 30898504,
+   "eur": [
+    13407068,
+    17884398,
+    15070180,
+    16280873,
+    16339626,
+    17519716,
+    17765791,
+    19823341,
+    21405153,
+    21721806,
+    24594333,
+    24838237,
+    26518407,
+    27846467,
+    29715618,
+    35133428
+   ],
+   "kg": [
+    4182861,
+    4964118,
+    4390582,
+    5001649,
+    5395994,
+    5472116,
+    6114239,
+    6114131,
+    6479394,
+    7095959,
+    8909713,
+    6658272,
+    5393903,
+    5397668,
+    6498612,
+    7424417
+   ],
+   "sold": [
+    44836,
+    60920,
+    42965,
+    36022,
+    52745,
+    34713,
+    130342,
+    80074,
+    119888,
+    105621,
+    121814,
+    336176,
+    1071174,
+    2786939,
+    3697402,
+    9436519
+   ],
+   "price": [
+    3.205,
+    3.603,
+    3.432,
+    3.255,
+    3.028,
+    3.202,
+    2.906,
+    3.242,
+    3.304,
+    3.061,
+    2.76,
+    3.73,
+    4.916,
+    5.159,
+    4.573,
+    4.732
+   ],
+   "agency": 35133000,
+   "sellers": [
+    [
+     "TR",
+     0.2967,
+     3.84
+    ],
+    [
+     "MK",
+     0.2435,
+     3.88
+    ],
+    [
+     "CN",
+     0.137,
+     4.03
+    ],
+    [
+     "IT",
+     0.0953,
+     7.78
+    ],
+    [
+     "CZ",
+     0.0399,
+     38.38
+    ],
+    [
+     "DE",
+     0.0362,
+     11.1
+    ]
+   ],
+   "fine": [
+    [
+     "854449",
+     "Electric conductors, for a voltage <= 1.000 V, insulated, not fitted with connectors, n.e.s.",
+     18956964,
+     4.19
+    ],
+    [
+     "854442",
+     "Electric conductors for a voltage <= 1.000 V, insulated, fitted with connectors, n.e.s.",
+     3936068,
+     9.99
+    ],
+    [
+     "854460",
+     "Electric conductors, for a voltage > 1.000 V, insulated, n.e.s.",
+     3158942,
+     5.63
+    ],
+    [
+     "854470",
+     "Optical fibre cables made up of individually sheathed fibres, whether or not containing electric conductors or fitted with connectors",
+     2357227,
+     4.18
+    ],
+    [
+     "854411",
+     "Winding wire for electrical purposes, of copper, insulated",
+     1650169,
+     9.1
+    ]
+   ],
+   "mirror": [
+    25873254,
+    24803257
+   ],
+   "now": [
+    29199011,
+    36476664
+   ],
+   "grown": null,
+   "made": [
+    [
+     "2732",
+     2023
+    ]
+   ],
+   "place": 12,
+   "score": 81.2,
+   "places": [
+    0.915,
+    0.845,
+    0.259,
+    0.421,
+    0.934,
+    0.624,
+    0.986,
+    0.849
+   ],
+   "growth": 0.0687,
+   "steady": 0.862,
+   "related": 18489994,
+   "makers": [
+    "AL",
+    "MK",
+    "BA",
+    "MD"
+   ],
+   "near": 0.2958
+  }
+ ],
+ "examples": [
+  {
+   "id": "2201",
+   "en": "Bottled water",
+   "sq": "Ujë në shishe",
+   "text": "Waters, incl. natural or artificial mineral waters and aerated waters, not containing added sugar, other sweetening matter or flavoured; ice and snow",
+   "kind": "food",
+   "out": null,
+   "size": 13764231,
+   "eur": [
+    2891518,
+    2543765,
+    2890127,
+    3184207,
+    4128143,
+    4599129,
+    5198722,
+    5901125,
+    6474903,
+    6147707,
+    5627267,
+    9249757,
+    11099993,
+    11680929,
+    13813744,
+    15798021
+   ],
+   "kg": [
+    14786709,
+    12683938,
+    13172149,
+    13768347,
+    19155803,
+    22776055,
+    24986351,
+    28566189,
+    30443853,
+    26588870,
+    26397827,
+    42456207,
+    43231355,
+    43597062,
+    50420784,
+    56435936
+   ],
+   "sold": [
+    64451,
+    133462,
+    165268,
+    191756,
+    420879,
+    597508,
+    704894,
+    1094009,
+    607475,
+    617636,
+    175602,
+    710060,
+    1499970,
+    2179301,
+    2829239,
+    3412882
+   ],
+   "price": [
+    0.196,
+    0.201,
+    0.219,
+    0.231,
+    0.216,
+    0.202,
+    0.208,
+    0.207,
+    0.213,
+    0.231,
+    0.213,
+    0.218,
+    0.257,
+    0.268,
+    0.274,
+    0.28
+   ],
+   "agency": 15798000,
+   "sellers": [
+    [
+     "AL",
+     0.4989,
+     0.21
+    ],
+    [
+     "SI",
+     0.1659,
+     0.55
+    ],
+    [
+     "IT",
+     0.0812,
+     0.73
+    ],
+    [
+     "HR",
+     0.0724,
+     0.35
+    ],
+    [
+     "XS",
+     0.0526,
+     0.24
+    ],
+    [
+     "GR",
+     0.0372,
+     0.2
+    ]
+   ],
+   "fine": [
+    [
+     "220110",
+     "Mineral waters and aerated waters, not containing added sugar, other sweetening matter or flavoured",
+     11395079,
+     0.28
+    ],
+    [
+     "220190",
+     "Ordinary natural water, not containing added sugar, other sweetening matter or flavoured; ice and snow (excl. mineral waters and aerated waters, sea water, distilled water, conductivity water or water of similar purity)",
+     2369153,
+     0.26
+    ]
+   ],
+   "mirror": [
+    10510493,
+    12878788
+   ],
+   "now": [
+    13868316,
+    15128389
+   ],
+   "grown": null,
+   "made": [
+    [
+     "1107",
+     2023
+    ]
+   ],
+   "place": 13,
+   "score": 80.6,
+   "places": [
+    0.793,
+    0.515,
+    0.699,
+    0.958,
+    0.878,
+    0.896,
+    0.851,
+    0.936
+   ],
+   "growth": 0.1671,
+   "steady": 0.75,
+   "related": 61166635,
+   "makers": [
+    "AL",
+    "GE"
+   ],
+   "near": 0.5792
+  },
+  {
+   "id": "7308",
+   "en": "Steel structures, doors and frames",
+   "sq": "Konstruksione, dyer dhe korniza çeliku",
+   "text": "Structures and parts of structures \"e.g., bridges and bridge-sections, lock-gates, towers, lattice masts, roofs, roofing frameworks, doors and windows and their frames and thresholds for doors, shutters, balustrades, pillars and columns\", of iron or steel; plates, rods, angles, shapes, sections, tubes and the like, prepared for use in structures, of iron or steel (excl. prefabricated buildings of heading 9406)",
+   "kind": "metal",
+   "out": null,
+   "size": 42947178,
+   "eur": [
+    16158725,
+    21520146,
+    23865829,
+    19402709,
+    16718124,
+    21606247,
+    24418314,
+    24403973,
+    24035811,
+    23997236,
+    31843093,
+    29753561,
+    30481299,
+    35174452,
+    41063512,
+    52603569
+   ],
+   "kg": [
+    13580827,
+    15834267,
+    16539902,
+    12744024,
+    10304046,
+    13967763,
+    19278339,
+    17819377,
+    18434407,
+    21384292,
+    26197075,
+    20942581,
+    15899995,
+    19269147,
+    25605889,
+    31854769
+   ],
+   "sold": [
+    166751,
+    474818,
+    238244,
+    859832,
+    1461154,
+    2662688,
+    2407540,
+    2385912,
+    3680904,
+    5606265,
+    9761350,
+    11420810,
+    19156920,
+    24225516,
+    35582165,
+    36936931
+   ],
+   "price": [
+    1.19,
+    1.359,
+    1.443,
+    1.522,
+    1.622,
+    1.547,
+    1.267,
+    1.37,
+    1.304,
+    1.122,
+    1.216,
+    1.421,
+    1.917,
+    1.825,
+    1.604,
+    1.651
+   ],
+   "agency": 52604000,
+   "sellers": [
+    [
+     "TR",
+     0.2213,
+     1.88
+    ],
+    [
+     "AL",
+     0.2093,
+     1.66
+    ],
+    [
+     "GR",
+     0.1525,
+     2.3
+    ],
+    [
+     "IT",
+     0.1225,
+     1.52
+    ],
+    [
+     "DE",
+     0.0414,
+     1.69
+    ],
+    [
+     "CH",
+     0.0395,
+     1.0
+    ]
+   ],
+   "fine": [
+    [
+     "730890",
+     "Structures and parts of structures, of iron or steel, n.e.s. (excl. bridges and bridge-sections, towers and lattice masts, doors and windows and their frames, thresholds for doors, props and similar equipment for scaffolding, shuttering, propping or pit-propping)",
+     31845962,
+     1.74
+    ],
+    [
+     "730840",
+     "Equipment for scaffolding, shuttering, propping or pit-propping (excl. composite sheetpiling products and formwork panels for poured-in-place concrete, which have the characteristics of moulds)",
+     6614611,
+     1.19
+    ],
+    [
+     "730830",
+     "Doors, windows and their frames and thresholds for doors, of iron or steel",
+     4079824,
+     2.63
+    ],
+    [
+     "730820",
+     "Towers and lattice masts, of iron or steel",
+     302532,
+     1.93
+    ],
+    [
+     "730810",
+     "Bridges and bridge-sections, of iron or steel",
+     104248,
+     3.33
+    ]
+   ],
+   "mirror": [
+    33363404,
+    39584246
+   ],
+   "now": [
+    41461826,
+    64263237
+   ],
+   "grown": null,
+   "made": [
+    [
+     "2511",
+     2023
+    ]
+   ],
+   "place": 4,
+   "score": 83.3,
+   "places": [
+    0.96,
+    0.621,
+    0.494,
+    0.722,
+    0.991,
+    0.906,
+    0.851,
+    0.859
+   ],
+   "growth": 0.1185,
+   "steady": 0.787,
+   "related": 66356127,
+   "makers": [
+    "AL",
+    "BA"
+   ],
+   "near": 0.3134
+  },
+  {
+   "id": "4418",
+   "en": "Wooden doors, windows and parquet",
+   "sq": "Dyer, dritare dhe parket druri",
+   "text": "Builders' joinery and carpentry, of wood, incl. cellular wood panels, assembled flooring panels, shingles and shakes, of wood (excl. plywood panelling, blocks, strips and friezes for parquet flooring, not assembled, and pre-fabricated buildings)",
+   "kind": "wood",
+   "out": null,
+   "size": 19089222,
+   "eur": [
+    8453499,
+    8115985,
+    7512023,
+    8679878,
+    8851270,
+    8797643,
+    10986010,
+    9890990,
+    10824535,
+    12160988,
+    11130011,
+    17552099,
+    18301014,
+    17217952,
+    19202028,
+    20847687
+   ],
+   "kg": [
+    7441015,
+    6642330,
+    7387716,
+    8523269,
+    8012603,
+    8238874,
+    10240431,
+    9687434,
+    10806448,
+    11965359,
+    11012170,
+    13647486,
+    12477967,
+    12297105,
+    13514874,
+    14085324
+   ],
+   "sold": [
+    506430,
+    509895,
+    446646,
+    609690,
+    938800,
+    731756,
+    1336829,
+    1868880,
+    2158735,
+    2825305,
+    2803654,
+    3997893,
+    6111961,
+    7489541,
+    10576318,
+    11860466
+   ],
+   "price": [
+    1.136,
+    1.222,
+    1.017,
+    1.018,
+    1.105,
+    1.068,
+    1.073,
+    1.021,
+    1.002,
+    1.016,
+    1.011,
+    1.286,
+    1.467,
+    1.4,
+    1.421,
+    1.48
+   ],
+   "agency": 20848000,
+   "sellers": [
+    [
+     "CN",
+     0.1792,
+     1.09
+    ],
+    [
+     "AT",
+     0.1144,
+     1.26
+    ],
+    [
+     "CZ",
+     0.1102,
+     1.69
+    ],
+    [
+     "DE",
+     0.0885,
+     1.28
+    ],
+    [
+     "PL",
+     0.0803,
+     2.18
+    ],
+    [
+     "HR",
+     0.0705,
+     2.85
+    ]
+   ],
+   "fine": [
+    [
+     "441829",
+     "Doors and their frames and thresholds, of wood (excl. of tropical wood)",
+     7116942,
+     1.47
+    ],
+    [
+     "441875",
+     "Flooring panels, multilayer, assembled, of wood other than bamboo (excl. for mosaic floors)",
+     4041456,
+     3.08
+    ],
+    [
+     "441840",
+     "Wooden shuttering for concrete constructional work (excl. plywood boarding)",
+     3382289,
+     0.84
+    ],
+    [
+     "441899",
+     "Builders' joinery and carpentry, of wood, incl. cellular wood panels (excl. of bamboo, windows, French windows and their frames, doors and their frames and thresholds, posts and beams, assembled flooring panels, wooden shuttering for concrete constructional work, shingles, shakes and prefabricated buildings)",
+     2281412,
+     1.81
+    ],
+    [
+     "441881",
+     "Glue-laminated timber \"glulam\"",
+     1136824,
+     1.05
+    ]
+   ],
+   "mirror": [
+    14673835,
+    15172423
+   ],
+   "now": [
+    17118950,
+    17525871
+   ],
+   "grown": null,
+   "made": null,
+   "place": 18,
+   "score": 79.7,
+   "places": [
+    0.847,
+    0.979,
+    0.256,
+    0.744,
+    0.965,
+    0.414,
+    0.668,
+    0.647
+   ],
+   "growth": 0.0682,
+   "steady": 0.924,
+   "related": 7088321,
+   "makers": [
+    "BA"
+   ],
+   "near": 0.0662
+  },
+  {
+   "id": "0102",
+   "en": "Live cattle",
+   "sq": "Gjedhe të gjalla",
+   "text": "Live bovine animals",
+   "kind": "food",
+   "out": null,
+   "size": 90888282,
+   "eur": [
+    7474233,
+    5369994,
+    7504558,
+    8793149,
+    11241857,
+    8499827,
+    6868488,
+    9922082,
+    14363119,
+    18424403,
+    28779984,
+    47727479,
+    67801302,
+    83795373,
+    94001227,
+    94868245
+   ],
+   "kg": [
+    7674044,
+    4230819,
+    6015125,
+    7101064,
+    8126825,
+    6132402,
+    4837338,
+    7660676,
+    10847432,
+    13228387,
+    20792548,
+    33645024,
+    37437361,
+    40874793,
+    42799795,
+    37699111
+   ],
+   "sold": [
+    387281,
+    104111,
+    62546,
+    0,
+    200,
+    0,
+    0,
+    0,
+    16500,
+    0,
+    0,
+    0,
+    855696,
+    3105052,
+    7133025,
+    3168509
+   ],
+   "price": [
+    0.974,
+    1.269,
+    1.248,
+    1.238,
+    1.383,
+    1.386,
+    1.42,
+    1.295,
+    1.324,
+    1.393,
+    1.384,
+    1.419,
+    1.811,
+    2.05,
+    2.196,
+    2.516
+   ],
+   "agency": 94868000,
+   "sellers": [
+    [
+     "HU",
+     0.277,
+     2.18
+    ],
+    [
+     "HR",
+     0.2363,
+     2.32
+    ],
+    [
+     "SI",
+     0.1376,
+     2.29
+    ],
+    [
+     "RO",
+     0.1278,
+     1.98
+    ],
+    [
+     "XS",
+     0.0776,
+     2.07
+    ],
+    [
+     "BG",
+     0.0473,
+     2.07
+    ]
+   ],
+   "fine": [
+    [
+     "010229",
+     "Live cattle (excl. pure-bred for breeding)",
+     80565996,
+     2.16
+    ],
+    [
+     "010221",
+     "Pure-bred cattle for breeding",
+     10320696,
+     3.25
+    ],
+    [
+     "010290",
+     "Live bovine animals (excl. cattle and buffalo)",
+     1590,
+     1.16
+    ]
+   ],
+   "mirror": [
+    93842795,
+    83676856
+   ],
+   "now": [
+    77799024,
+    76271465
+   ],
+   "grown": null,
+   "made": null,
+   "place": 22,
+   "score": 78.9,
+   "places": [
+    0.991,
+    0.216,
+    0.868,
+    0.64,
+    0.92,
+    0.0,
+    0.941,
+    0.685
+   ],
+   "growth": 0.2363,
+   "steady": 0.615,
+   "related": 0,
+   "makers": [
+    "MK",
+    "MD",
+    "GE"
+   ],
+   "near": 0.0827
+  },
+  {
+   "id": "2523",
+   "en": "Cement",
+   "sq": "Çimento",
+   "text": "Cement, incl. cement clinkers, whether or not coloured",
+   "kind": "materials",
+   "out": null,
+   "size": 87032771,
+   "eur": [
+    39188044,
+    42834400,
+    46646187,
+    41318323,
+    36802889,
+    36889296,
+    36567647,
+    38585838,
+    42845542,
+    45038728,
+    52058715,
+    59462652,
+    61621275,
+    77774734,
+    83998084,
+    99325496
+   ],
+   "kg": [
+    523531754,
+    611205824,
+    800350251,
+    704816232,
+    542193519,
+    582975527,
+    672541042,
+    739103434,
+    809532497,
+    742167548,
+    786957307,
+    884081833,
+    615018379,
+    757916890,
+    825442226,
+    1003714873
+   ],
+   "sold": [
+    200540,
+    1183272,
+    133118,
+    2321594,
+    2232380,
+    2009013,
+    1769,
+    22199,
+    216211,
+    1748,
+    846,
+    28042,
+    334295,
+    47496,
+    102649,
+    1795967
+   ],
+   "price": [
+    0.075,
+    0.07,
+    0.058,
+    0.059,
+    0.068,
+    0.063,
+    0.054,
+    0.052,
+    0.053,
+    0.061,
+    0.066,
+    0.067,
+    0.1,
+    0.103,
+    0.102,
+    0.099
+   ],
+   "agency": 99325000,
+   "sellers": [
+    [
+     "AL",
+     0.4758,
+     0.1
+    ],
+    [
+     "MK",
+     0.2555,
+     0.09
+    ],
+    [
+     "TR",
+     0.2099,
+     0.11
+    ],
+    [
+     "BG",
+     0.0383,
+     0.1
+    ],
+    [
+     "XS",
+     0.0098,
+     0.11
+    ],
+    [
+     "GR",
+     0.0082,
+     0.16
+    ]
+   ],
+   "fine": [
+    [
+     "252329",
+     "Portland cement (excl. white, whether or not artificially coloured)",
+     77172209,
+     0.1
+    ],
+    [
+     "252310",
+     "Cement clinkers",
+     5225068,
+     0.07
+    ],
+    [
+     "252321",
+     "White portland cement, whether or not artificially coloured",
+     4131522,
+     0.16
+    ],
+    [
+     "252390",
+     "Cement, whether or not coloured (excl. portland cement and aluminous cement)",
+     417965,
+     0.11
+    ],
+    [
+     "252330",
+     "Aluminous cement",
+     86007,
+     0.77
+    ]
+   ],
+   "mirror": [
+    72765486,
+    86038741
+   ],
+   "now": [
+    84833967,
+    81152823
+   ],
+   "grown": null,
+   "made": [
+    [
+     "2351",
+     2022
+    ]
+   ],
+   "place": 27,
+   "score": 77.9,
+   "places": [
+    0.986,
+    0.591,
+    0.624,
+    0.991,
+    0.711,
+    0.214,
+    0.941,
+    0.969
+   ],
+   "growth": 0.1467,
+   "steady": 0.778,
+   "related": 1493376,
+   "makers": [
+    "AL",
+    "MK",
+    "BA"
+   ],
+   "near": 0.7411
+  }
+ ],
+ "past_test": {
+  "products": 342,
+  "came_true": 128,
+  "by_chance": 18.7,
+  "ways": {
+   "our score": {
+    "hits": 36,
+    "average_precision": 0.687,
+    "range": [
+     30,
+     42
+    ]
+   },
+   "largest imports first": {
+    "hits": 34,
+    "average_precision": 0.631,
+    "range": [
+     28,
+     41
+    ],
+    "ours_minus_this": [
+     -6,
+     9
+    ]
+   },
+   "largest exports first": {
+    "hits": 30,
+    "average_precision": 0.601,
+    "range": [
+     23,
+     37
+    ],
+    "ours_minus_this": [
+     0,
+     12
+    ]
+   }
+  },
+  "barely_exported_before": {
+   "products": 197,
+   "came_true": 40,
+   "our score": 19,
+   "largest imports first": 24,
+   "largest exports first": 19
+  },
+  "top": [
+   {
+    "product": "2202",
+    "came_true": true,
+    "exports_before": 12796592,
+    "exports_later": 45018190,
+    "en": "Soft drinks and energy drinks",
+    "sq": "Pije joalkoolike dhe energjike"
+   },
+   {
+    "product": "9403",
+    "came_true": true,
+    "exports_before": 8210834,
+    "exports_later": 41741490,
+    "en": "Furniture",
+    "sq": "Mobilie"
+   },
+   {
+    "product": "0709",
+    "came_true": true,
+    "exports_before": 1253319,
+    "exports_later": 7026798,
+    "en": "Peppers and other fresh vegetables",
+    "sq": "Speca dhe perime të tjera të freskëta"
+   },
+   {
+    "product": "3214",
+    "came_true": true,
+    "exports_before": 1364885,
+    "exports_later": 7706229,
+    "en": "Putty, fillers and sealants",
+    "sq": "Stuko dhe silikona"
+   },
+   {
+    "product": "7308",
+    "came_true": true,
+    "exports_before": 3891027,
+    "exports_later": 32248204,
+    "en": "Steel structures, doors and frames",
+    "sq": "Konstruksione, dyer dhe korniza çeliku"
+   },
+   {
+    "product": "9401",
+    "came_true": true,
+    "exports_before": 1464717,
+    "exports_later": 7039452,
+    "en": "Chairs, sofas and seats",
+    "sq": "Karrige, divane dhe ulëse"
+   },
+   {
+    "product": "3923",
+    "came_true": false,
+    "exports_before": 11267337,
+    "exports_later": 16817533,
+    "en": "Plastic packaging",
+    "sq": "Ambalazh plastik"
+   },
+   {
+    "product": "4407",
+    "came_true": true,
+    "exports_before": 496619,
+    "exports_later": 1743188,
+    "en": "Sawn timber",
+    "sq": "Dru i sharruar"
+   },
+   {
+    "product": "2203",
+    "came_true": false,
+    "exports_before": 8666601,
+    "exports_later": 11036620,
+    "en": "Beer",
+    "sq": "Birrë"
+   },
+   {
+    "product": "2201",
+    "came_true": true,
+    "exports_before": 773040,
+    "exports_later": 2807141,
+    "en": "Bottled water",
+    "sq": "Ujë në shishe"
+   },
+   {
+    "product": "2005",
+    "came_true": true,
+    "exports_before": 1319506,
+    "exports_later": 5806784,
+    "en": "Canned vegetables and ajvar",
+    "sq": "Perime të konservuara dhe ajvar"
+   },
+   {
+    "product": "3925",
+    "came_true": true,
+    "exports_before": 11756531,
+    "exports_later": 53666714,
+    "en": "Plastic windows, doors and shutters",
+    "sq": "Dritare, dyer dhe roleta plastike"
+   },
+   {
+    "product": "9404",
+    "came_true": true,
+    "exports_before": 1788363,
+    "exports_later": 51632545,
+    "en": "Mattresses, pillows and quilts",
+    "sq": "Dyshekë, jastëkë dhe jorganë"
+   },
+   {
+    "product": "7314",
+    "came_true": true,
+    "exports_before": 2222906,
+    "exports_later": 16161908,
+    "en": "Wire mesh and fencing",
+    "sq": "Rrjeta teli dhe rrethoja"
+   },
+   {
+    "product": "2204",
+    "came_true": false,
+    "exports_before": 4224203,
+    "exports_later": 4661507,
+    "en": "Wine",
+    "sq": "Verë"
+   },
+   {
+    "product": "1905",
+    "came_true": true,
+    "exports_before": 1268896,
+    "exports_later": 3801543,
+    "en": "Bread, biscuits and pastries",
+    "sq": "Bukë, biskota dhe pasta"
+   },
+   {
+    "product": "4819",
+    "came_true": true,
+    "exports_before": 1499833,
+    "exports_later": 3374801,
+    "en": "Cardboard boxes and paper bags",
+    "sq": "Kuti kartoni dhe qese letre"
+   },
+   {
+    "product": "1512",
+    "came_true": true,
+    "exports_before": 572777,
+    "exports_later": 5678100,
+    "en": "Sunflower oil",
+    "sq": "Vaj luledielli"
+   },
+   {
+    "product": "7306",
+    "came_true": true,
+    "exports_before": 11859157,
+    "exports_later": 31669911,
+    "en": "Welded steel pipes",
+    "sq": "Gypa çeliku të salduar"
+   },
+   {
+    "product": "7610",
+    "came_true": true,
+    "exports_before": 4608431,
+    "exports_later": 20274390,
+    "en": "Aluminium windows, doors and facades",
+    "sq": "Dritare, dyer dhe fasada alumini"
+   },
+   {
+    "product": "6802",
+    "came_true": true,
+    "exports_before": 1014047,
+    "exports_later": 3130412,
+    "en": "Worked marble and granite",
+    "sq": "Mermer dhe granit i përpunuar"
+   },
+   {
+    "product": "2001",
+    "came_true": false,
+    "exports_before": 1716307,
+    "exports_later": 3313379,
+    "en": "Pickles in vinegar",
+    "sq": "Turshi"
+   },
+   {
+    "product": "7208",
+    "came_true": true,
+    "exports_before": 441144,
+    "exports_later": 933892,
+    "en": "Hot-rolled steel sheet",
+    "sq": "Llamarinë e petëzuar në të nxehtë"
+   },
+   {
+    "product": "4418",
+    "came_true": true,
+    "exports_before": 2284307,
+    "exports_later": 9975442,
+    "en": "Wooden doors, windows and parquet",
+    "sq": "Dyer, dritare dhe parket druri"
+   },
+   {
+    "product": "3920",
+    "came_true": false,
+    "exports_before": 3026223,
+    "exports_later": 5039456,
+    "en": "Plastic film and sheets",
+    "sq": "Folie dhe pllaka plastike"
+   },
+   {
+    "product": "0403",
+    "came_true": true,
+    "exports_before": 434434,
+    "exports_later": 1162647,
+    "en": "Yoghurt and sour cream",
+    "sq": "Jogurt dhe kos"
+   },
+   {
+    "product": "1704",
+    "came_true": true,
+    "exports_before": 682055,
+    "exports_later": 1683358,
+    "en": "Sweets and chewing gum",
+    "sq": "Bonbone dhe çamçakëz"
+   },
+   {
+    "product": "0810",
+    "came_true": false,
+    "exports_before": 4603473,
+    "exports_later": 2726170,
+    "en": "Strawberries, raspberries and kiwis",
+    "sq": "Dredhëza, mjedra dhe kivi"
+   },
+   {
+    "product": "0602",
+    "came_true": false,
+    "exports_before": 452502,
+    "exports_later": 611389,
+    "en": "Trees, seedlings and pot plants",
+    "sq": "Fidanë dhe bimë në vazo"
+   },
+   {
+    "product": "1601",
+    "came_true": true,
+    "exports_before": 715383,
+    "exports_later": 1507668,
+    "en": "Sausages and salami",
+    "sq": "Suxhuk, salsiçe dhe sallam"
+   },
+   {
+    "product": "7217",
+    "came_true": true,
+    "exports_before": 740703,
+    "exports_later": 1596514,
+    "en": "Steel wire",
+    "sq": "Tel çeliku"
+   },
+   {
+    "product": "8507",
+    "came_true": true,
+    "exports_before": 513434,
+    "exports_later": 1123350,
+    "en": "Rechargeable and car batteries",
+    "sq": "Akumulatorë dhe bateri makinash"
+   },
+   {
+    "product": "2007",
+    "came_true": true,
+    "exports_before": 1094593,
+    "exports_later": 2297442,
+    "en": "Jam and marmalade",
+    "sq": "Reçel dhe marmelatë"
+   },
+   {
+    "product": "3004",
+    "came_true": false,
+    "exports_before": 1096612,
+    "exports_later": 1363044,
+    "en": "Medicines",
+    "sq": "Barna"
+   },
+   {
+    "product": "4401",
+    "came_true": false,
+    "exports_before": 172296,
+    "exports_later": 377710,
+    "en": "Firewood and pellets",
+    "sq": "Dru zjarri dhe pelet"
+   },
+   {
+    "product": "8708",
+    "came_true": true,
+    "exports_before": 1130421,
+    "exports_later": 2401014,
+    "en": "Car parts",
+    "sq": "Pjesë makinash"
+   },
+   {
+    "product": "0702",
+    "came_true": true,
+    "exports_before": 139666,
+    "exports_later": 1346849,
+    "en": "Tomatoes",
+    "sq": "Domate"
+   },
+   {
+    "product": "7216",
+    "came_true": false,
+    "exports_before": 350166,
+    "exports_later": 590406,
+    "en": "Steel beams and angles",
+    "sq": "Trarë dhe profile çeliku"
+   },
+   {
+    "product": "7326",
+    "came_true": true,
+    "exports_before": 959633,
+    "exports_later": 5848921,
+    "en": "Other steel goods",
+    "sq": "Artikuj të tjerë çeliku"
+   },
+   {
+    "product": "3917",
+    "came_true": false,
+    "exports_before": 2471245,
+    "exports_later": 4846100,
+    "en": "Plastic pipes and fittings",
+    "sq": "Gypa plastikë dhe pjesë lidhëse"
+   },
+   {
+    "product": "6402",
+    "came_true": false,
+    "exports_before": 1180337,
+    "exports_later": 1848741,
+    "en": "Rubber and plastic shoes",
+    "sq": "Këpucë gome dhe plastike"
+   },
+   {
+    "product": "8431",
+    "came_true": false,
+    "exports_before": 962158,
+    "exports_later": 729999,
+    "en": "Parts for lifts and excavators",
+    "sq": "Pjesë për ashensorë dhe ekskavatorë"
+   },
+   {
+    "product": "2009",
+    "came_true": true,
+    "exports_before": 393632,
+    "exports_later": 2509961,
+    "en": "Fruit juice",
+    "sq": "Lëng frutash"
+   },
+   {
+    "product": "7210",
+    "came_true": true,
+    "exports_before": 207638,
+    "exports_later": 551805,
+    "en": "Galvanised and painted steel sheet",
+    "sq": "Llamarinë e galvanizuar dhe e lyer"
+   },
+   {
+    "product": "3921",
+    "came_true": true,
+    "exports_before": 7230977,
+    "exports_later": 20646897,
+    "en": "Foam and laminated plastic sheets",
+    "sq": "Pllaka plastike shkumë dhe të laminuara"
+   },
+   {
+    "product": "1806",
+    "came_true": false,
+    "exports_before": 1829283,
+    "exports_later": 3517930,
+    "en": "Chocolate",
+    "sq": "Çokollatë"
+   },
+   {
+    "product": "2523",
+    "came_true": true,
+    "exports_before": 80053,
+    "exports_later": 648704,
+    "en": "Cement",
+    "sq": "Çimento"
+   },
+   {
+    "product": "3924",
+    "came_true": true,
+    "exports_before": 485792,
+    "exports_later": 1441975,
+    "en": "Plastic kitchen and household goods",
+    "sq": "Enë dhe artikuj shtëpiakë plastikë"
+   },
+   {
+    "product": "6203",
+    "came_true": true,
+    "exports_before": 336231,
+    "exports_later": 1815398,
+    "en": "Men's trousers and suits",
+    "sq": "Pantallona dhe kostume për burra"
+   },
+   {
+    "product": "0901",
+    "came_true": true,
+    "exports_before": 3077763,
+    "exports_later": 7448508,
+    "en": "Coffee",
+    "sq": "Kafe"
+   }
+  ]
+ },
+ "caught": {
+  "table": "Agency chapter table, 2018 imports",
+  "said_eur": 14357000000,
+  "right_eur": 3347010967
+ }
+}
