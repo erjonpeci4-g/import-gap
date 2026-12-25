@@ -1,0 +1,15 @@
+source: Kosovo Agency of Statistics (ASKdata)
+site: https://askdata.rks-gov.net
+terms: Official statistics, free to reuse with credit to the agency
+what: Harvests in Kosovo by crop, tonnes
+min_rows: 100
+max_drop: 0.15
+product_pattern: \d{4}
+must_have:
+- '0701'
+- '1001'
+allowed:
+  flow:
+  - grown
+  measure:
+  - TONS

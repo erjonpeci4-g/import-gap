@@ -1,0 +1,12 @@
+source: Eurostat Comext metadata, CN8-CPA22
+site: https://ec.europa.eu/eurostat
+terms: 'Eurostat copyright policy: free reuse, also commercial, with credit (CC BY 4.0)'
+what: Which kind of factory makes which product
+min_rows: 1200
+max_drop: 0.15
+product_pattern: \d{4}
+must_have:
+- '1905'
+allowed:
+  flow:
+  - map

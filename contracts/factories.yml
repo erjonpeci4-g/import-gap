@@ -1,0 +1,12 @@
+source: Kosovo Agency of Statistics (ASKdata)
+site: https://askdata.rks-gov.net
+terms: Official statistics, free to reuse with credit to the agency
+what: What factories in Kosovo reported making, by kind of factory
+min_rows: 100
+max_drop: 0.3
+product_pattern: \d{4}
+must_have:
+- '1051'
+allowed:
+  flow:
+  - made

@@ -1,0 +1,38 @@
+{
+ "chosen": "learned points",
+ "points": {
+  "size": 8,
+  "steady": 14,
+  "growth": 11,
+  "cheap_per_kilo": 7,
+  "exports": 38,
+  "related": 0,
+  "similar_countries": 15,
+  "near": 7
+ },
+ "learned_on": [
+  2009,
+  2010,
+  2011,
+  2012,
+  2013
+ ],
+ "development": {
+  "equal points": {
+   "hits": 21.0,
+   "average_precision": 0.38
+  },
+  "learned points": {
+   "hits": 22.0,
+   "average_precision": 0.433
+  },
+  "largest imports first": {
+   "hits": 13.0,
+   "average_precision": 0.257
+  },
+  "largest exports first": {
+   "hits": 20.4,
+   "average_precision": 0.345
+  }
+ }
+}

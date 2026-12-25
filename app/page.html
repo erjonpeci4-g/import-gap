@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Import Gap</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23a5301f' d='M1 8h30v16H1z'/><path stroke='%23fff' stroke-width='2' d='M7 11v10M13 11v10M19 11v10M25 11v10'/></svg>">
+<style>
+:root{--abroad:#a5301f;--rib:#8b2517;--home:#1d4ed8;--ink:#1c1d21;--soft:#5d6068;--line:#d9dbe0;--ground:#f4f5f6}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ground);color:var(--ink);font:17px/1.5 "Segoe UI",system-ui,Roboto,sans-serif}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--home);outline-offset:3px}
+.steel :focus-visible{outline-color:#fff}
+.steel{color:#fff;background:repeating-linear-gradient(90deg,var(--abroad) 0 26px,var(--rib) 26px 30px,var(--abroad) 30px 56px,#b23a28 56px 60px)}
+.st{font-family:Bahnschrift,"DIN Condensed","Arial Narrow","Roboto Condensed",sans-serif;font-stretch:75%;font-weight:600;letter-spacing:.01em;line-height:1}
+.link{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.link:hover{text-decoration-thickness:3px}
+nav{display:flex;gap:28px;align-items:center;padding:16px clamp(18px,5vw,72px)}
+nav .st{font-size:27px;margin-right:auto}
+
+#start{min-height:100vh;display:flex;flex-direction:column}
+#start .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding:4vh clamp(18px,8vw,130px) 10vh}
+#start h1{font-size:clamp(50px,9.2vw,150px);max-width:10.5em;text-wrap:balance}
+#start p{font-size:clamp(18px,1.6vw,23px);margin:28px 0 34px;max-width:34em}
+form{display:flex;max-width:760px;position:relative}
+form input{flex:1;min-width:0;border:0;border-radius:0;padding:17px 20px;font-size:21px;background:#fff;color:var(--ink)}
+form button{background:var(--ink);color:#fff;padding:0 30px;font-size:21px}
+form button:hover{background:#000}
+.finds{position:absolute;top:100%;left:0;right:0;background:#fff;color:var(--ink);z-index:5;box-shadow:0 18px 40px #0005}
+.finds button{display:flex;justify-content:space-between;gap:16px;width:100%;padding:11px 20px}
+.finds button:hover,.finds .on{background:#e9ebef}
+.finds span{color:var(--soft);white-space:nowrap}
+.also{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:26px;font-size:19px}
+
+main{padding:0 clamp(18px,5vw,72px) 90px;max-width:1500px;margin:auto}
+h2{font-size:clamp(34px,4vw,56px);margin:40px 0 10px}
+h3{font-size:25px;margin-bottom:14px}
+.under{color:var(--soft);max-width:46em}
+.tools{display:flex;flex-wrap:wrap;gap:14px 30px;margin:26px 0 22px;align-items:center}
+.tools label{display:flex;gap:10px;align-items:center}
+select{border:1px solid #9a9da5;background:#fff;padding:8px 12px;border-radius:0}
+.row{display:grid;grid-template-columns:58px minmax(210px,1.1fr) minmax(0,2fr) 92px;gap:0 20px;align-items:center;width:100%;padding:8px 0;border-top:1px solid var(--line)}
+.row:hover .name{text-decoration:underline;text-underline-offset:4px}
+.row .n{font-size:27px;color:var(--soft);text-align:right}
+.row .name{font-size:19px;line-height:1.25}
+.box{height:36px;min-width:5px;display:block}
+.val{white-space:nowrap}
+.lane{display:flex;align-items:center;gap:12px;min-width:0}
+.fit{text-align:right;font-size:27px}
+.heads{color:var(--soft);font-size:15px;border:0;padding:0 0 6px}.heads:hover .name{text-decoration:none}.heads .fit,.heads .n,.heads .name{font-size:15px}
+.more{margin:26px 0;padding:12px 26px;background:var(--ink);color:#fff}
+
+.side{padding:clamp(24px,3.4vw,52px) clamp(18px,5vw,72px) 34px}
+.side h1{font-size:clamp(46px,7vw,112px);max-width:12em;text-wrap:balance}
+.side p{margin:14px 0 30px;max-width:60em;opacity:.92}
+.marks{display:flex;flex-wrap:wrap;gap:22px clamp(28px,4.5vw,72px)}
+.marks div{font-size:16px}.marks b{display:block;font-size:clamp(29px,3vw,44px);margin-bottom:5px}
+.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:54px clamp(34px,5vw,84px);margin-top:46px}
+.why{display:grid;grid-template-columns:62px 1fr;gap:4px 16px;padding:13px 0;border-top:1px solid var(--line)}
+.why b{font-size:24px;text-align:right}.why b small{font-size:15px;color:var(--soft)}
+.gap{margin-top:34px}
+.years{width:100%;height:auto;display:block;overflow:visible}
+.years text{font-size:15px;fill:var(--soft)}
+table{border-collapse:collapse;width:100%}
+td,th{padding:9px 14px 9px 0;border-top:1px solid var(--line);text-align:left;font-weight:400;vertical-align:top}
+th{color:var(--soft);font-size:15px;border:0;padding-bottom:4px}
+td.r,th.r{text-align:right;padding-right:0;white-space:nowrap}
+.bar{display:block;height:10px;background:var(--abroad);margin-top:5px}
+.home{color:var(--home)}
+.key{display:flex;gap:24px;margin:8px 0 0;color:var(--soft);font-size:15px}.key i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px}
+.src{color:var(--soft);font-size:15px;margin-top:10px}
+.scroll{overflow-x:auto}
+footer{color:var(--soft);font-size:15px;padding:26px clamp(18px,5vw,72px) 40px;border-top:1px solid var(--line);max-width:1500px;margin:auto}
+[hidden]{display:none!important}
+@media(max-width:860px){
+  nav{gap:18px;flex-wrap:wrap}.cols{grid-template-columns:minmax(0,1fr)}
+  .row{grid-template-columns:34px minmax(0,1fr) 44px;gap:4px 12px}.row .lane{grid-column:2/4;grid-row:2}.row .fit{grid-column:3;grid-row:1}.heads .lane{display:none}
+  .box{height:22px}form button{padding:0 18px}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const W = {
+en: {
+  title:'What could Kosovo make instead of buying?', lead:t=>`In ${D.last} Kosovo bought goods for €${bn(t)} billion from abroad. Type a product and see who sells it, at what price, and what speaks for making it here.`,
+  ask:'What would you make?', look:'Look it up', example:n=>`Use an example: ${n}`, list:'See the best chances', none:'No product found. Try another word, such as doors or juice.', back:'Back to the list', home:'Import Gap', test:'How sure is this?', other:'Shqip',
+  best:'Best chances to make here', bestUnder:n=>`${n} products Kosovo buys for at least €1 million a year. The fit score adds up eight signs, such as steady demand and similar countries that already make it. Open one to see each sign.`,
+  sort:'Order', kind:'Kind', s_fit:'Best fit first', s_size:'Largest purchases first', s_new:'Hardly sold abroad yet', all:'Everything', fit:'Fit', product:'Product', year:'Bought a year', more:'Show 50 more',
+  kinds:{food:'Food and drink',materials:'Stone, glass and cement',chemistry:'Chemicals and cosmetics',plastic:'Plastic and rubber',clothes:'Clothes, shoes and textiles',wood:'Wood and paper',metal:'Metal',machines:'Machines and electronics',vehicles:'Vehicles',home:'Furniture and home',other:'Other goods'},
+  m_year:'bought a year', m_price:'per kilo', m_tons:'tonnes a year', m_growth:'a year since '+'', m_fit:'fit, out of 100', m_place:n=>`place out of ${n}`,
+  pro:'What speaks for making it here', con:'What speaks against it', of:'of',
+  sig:{
+    size:(p,h)=>`Kosovo buys ${eur(p.size)} of it a year.`,
+    steady:(p,h)=>h?`Demand is steady: the weakest of the last five years was still ${pc(p.steady)} of a normal one.`:`Demand jumps around: the weakest of the last five years was ${pc(p.steady)} of a normal one.`,
+    growth:(p,h)=>p.growth>=0?`Purchases grew ${pc(p.growth)} a year${h?'':', slower than most products'}.`:`Purchases shrank ${pc(-p.growth)} a year.`,
+    cheap_per_kilo:(p,h)=>price(p)?(h?`At ${price(p)} a kilo, transport eats a large part of the price. Being close helps.`:`At ${price(p)} a kilo it pays to ship it from far away. Being close helps little.`):'The official weight is not reliable, so there is no price per kilo.',
+    exports:(p,h)=>`Kosovo ${h?'already sells':'sells only'} ${eur(avg3(p.sold))} of it abroad a year.`,
+    related:(p,h)=>`Kosovo sells ${eur(p.related)} of related goods abroad a year.`,
+    similar_countries:(p,h)=>p.makers.length?`${p.makers.length} of 6 similar countries sell a lot of it abroad: ${p.makers.map(land).join(', ')}.`:'None of 6 similar countries sells much of it abroad.',
+    near:(p,h)=>`${pc(p.near)} comes from neighbouring countries, where costs are close to ours.`},
+  local:'Already made or grown here', made:(k,y)=>`Factories in Kosovo reported making goods of this kind in ${y} (industry class ${k}). The exact product is not published.`, grown:(t,y,b)=>`Farms in Kosovo harvested ${num(t)} tonnes in ${y}. Imports were ${num(b)} tonnes.`,
+  years:'Year by year', bought:'Bought from abroad', soldK:'Sold abroad by Kosovo', pkilo:'Price per kilo', now:(m,a)=>`January to ${m} ${D.last+1}: ${a} than in the same months of ${D.last}.`, up:x=>`${pc(x)} more`, down:x=>`${pc(x)} less`,
+  who:'Who sells it now', country:'Country', share:'Share', perkilo:'Per kilo', whoUnder:y=>`Average of ${y-2} to ${y}.`,
+  fine:'What is inside', fineUnder:'Official descriptions, largest first.', 
+  check:'Do others see the same?', checkT:(a,b)=>`Countries that report their own sales say they sold ${eur(a)} of it to Kosovo a year. Kosovo counted ${eur(b)} from the same countries.`, checkNote:'A gap is normal: goods often pass through a third country, and Kosovo adds the freight.', checkBad:'The two sides differ by more than half, so read the size with care.', agency:(a,b)=>`The statistics agency publishes ${eur(a)} for ${D.last}, Eurostat ${eur(b)}. We use Eurostat because it also has the weight.`,
+  src:'See the official numbers:', L:{eurostat:'yearly values and weight',sellers:'by country',months:'by month',peers:'similar countries',mirror:'partner reports',agency:'statistics agency'},
+  out:{climate:'It does not grow or live here, so it gets no score.',ground:'It comes out of the ground or a power plant, so it gets no score.',state:'Arms, coins and blood products are for the state, so they get no score.',vehicle:'Vehicles need plants far larger than this market, so they get no score.',used:'Second-hand and waste goods are not made, so they get no score.'},
+  tested:'We tried the score on the past', testLead:t=>`We ranked products using only data up to 2019. Then we looked at which ones Kosovo really sold much more of abroad in 2023 to 2025: at least double, and at least €250,000 a year more.`,
+  way:'The first 50 by', hits:'came true', range:'likely range', w:{'our score':'Our fit score','largest imports first':'Largest imports first','largest exports first':'Largest exports first',chance:'Picking at random'},
+  how:'What the score is made of', points:'Points', sname:{size:'How much is bought',steady:'Steady demand',growth:'Growth',cheap_per_kilo:'Costly to transport',exports:'Already sold abroad',related:'Related goods sold abroad',similar_countries:'Similar countries make it',near:'Bought from neighbours'},
+  fresh:'Where the numbers come from', source:'Source', newest:'Newest', checked:'Checked', rows:'Numbers', moved:'First numbers and final numbers', movedT:r=>`The agency publishes each month first and corrects it later. For ${r[0]} the months added up to €${bn(r[1])} billion, and the final year says €${bn(r[2])} billion.`,
+  foot:'The score shows where demand and signs of local ability meet. It knows nothing about your costs, skills or permits, and it is not investment advice.', credit:'The idea of replaceable imports in Kosovo was first worked on by FLOSSK in its MERIKS project.'},
+sq: {
+  title:'Çka mund të prodhojë Kosova në vend që ta blejë?', lead:t=>`Në vitin ${D.last} Kosova bleu mallra për ${bn(t)} miliardë euro nga jashtë. Shkruaj një produkt dhe shiko kush e shet, me çfarë çmimi dhe çka flet për prodhimin e tij këtu.`,
+  ask:'Çka do të prodhoje?', look:'Kërko', example:n=>`Provo një shembull: ${n}`, list:'Shiko mundësitë më të mira', none:'Nuk u gjet asnjë produkt. Provo një fjalë tjetër, p.sh. dyer ose lëng.', back:'Kthehu te lista', home:'Import Gap', test:'Sa e sigurt është kjo?', other:'English',
+  best:'Mundësitë më të mira për prodhim këtu', bestUnder:n=>`${n} produkte që Kosova i blen për së paku 1 milion euro në vit. Pikët mbledhin tetë shenja, si kërkesa e qëndrueshme dhe vendet e ngjashme që tashmë e prodhojnë. Hape një produkt për t'i parë të gjitha.`,
+  sort:'Renditja', kind:'Lloji', s_fit:'Më të përshtatshmet', s_size:'Blerjet më të mëdha', s_new:'Ende pothuaj pa eksport', all:'Të gjitha', fit:'Pikë', product:'Produkti', year:'Blerë në vit', more:'Shfaq edhe 50',
+  kinds:{food:'Ushqim dhe pije',materials:'Gur, qelq dhe çimento',chemistry:'Kimikate dhe kozmetikë',plastic:'Plastikë dhe gomë',clothes:'Veshje, këpucë dhe tekstil',wood:'Dru dhe letër',metal:'Metal',machines:'Makina dhe elektronikë',vehicles:'Automjete',home:'Mobilie dhe shtëpi',other:'Mallra të tjera'},
+  m_year:'blerë në vit', m_price:'për kilogram', m_tons:'tonë në vit', m_fit:'pikë nga 100', m_place:n=>`vendi nga ${n}`,
+  pro:'Çka flet për prodhimin këtu', con:'Çka flet kundër', of:'nga',
+  sig:{
+    size:p=>`Kosova blen ${eur(p.size)} në vit.`,
+    steady:(p,h)=>h?`Kërkesa është e qëndrueshme: viti më i dobët nga pesë të fundit ishte ${pc(p.steady)} e një viti normal.`:`Kërkesa luhatet: viti më i dobët nga pesë të fundit ishte ${pc(p.steady)} e një viti normal.`,
+    growth:(p,h)=>p.growth>=0?`Blerjet u rritën ${pc(p.growth)} në vit${h?'':', më ngadalë se te shumica e produkteve'}.`:`Blerjet ranë ${pc(-p.growth)} në vit.`,
+    cheap_per_kilo:(p,h)=>price(p)?(h?`Me ${price(p)} për kilogram, transporti ha një pjesë të madhe të çmimit. Afërsia ndihmon.`:`Me ${price(p)} për kilogram ia vlen të sillet edhe nga larg. Afërsia ndihmon pak.`):'Pesha zyrtare nuk është e besueshme, prandaj nuk ka çmim për kilogram.',
+    exports:(p,h)=>`Kosova ${h?'tashmë shet':'shet vetëm'} ${eur(avg3(p.sold))} jashtë në vit.`,
+    related:p=>`Kosova shet jashtë ${eur(p.related)} mallra të ngjashme në vit.`,
+    similar_countries:p=>p.makers.length?`${p.makers.length} nga 6 vende të ngjashme shesin shumë jashtë: ${p.makers.map(land).join(', ')}.`:'Asnjë nga 6 vendet e ngjashme nuk shet shumë jashtë.',
+    near:p=>`${pc(p.near)} vjen nga vendet fqinje, ku kostot janë afër tonave.`},
+  local:'Tashmë prodhohet ose rritet këtu', made:(k,y)=>`Fabrikat në Kosovë raportuan prodhim të këtij lloji në ${y} (klasa industriale ${k}). Produkti i saktë nuk publikohet.`, grown:(t,y,b)=>`Fermat në Kosovë korrën ${num(t)} tonë në ${y}. Importi ishte ${num(b)} tonë.`,
+  years:'Vit pas viti', bought:'Blerë nga jashtë', soldK:'Shitur jashtë nga Kosova', pkilo:'Çmimi për kilogram', now:(m,a)=>`Janar deri ${m} ${D.last+1}: ${a} se në të njëjtët muaj të ${D.last}.`, up:x=>`${pc(x)} më shumë`, down:x=>`${pc(x)} më pak`,
+  who:'Kush e shet tani', country:'Vendi', share:'Pjesa', perkilo:'Për kilogram', whoUnder:y=>`Mesatarja e viteve ${y-2} deri ${y}.`,
+  fine:'Çka ka brenda', fineUnder:'Përshkrimet zyrtare në anglisht, më të mëdhatë të parat.',
+  check:'A e shohin edhe të tjerët njësoj?', checkT:(a,b)=>`Vendet që raportojnë shitjet e tyre thonë se i shitën Kosovës ${eur(a)} në vit. Kosova numëroi ${eur(b)} nga të njëjtat vende.`, checkNote:'Një dallim është normal: malli shpesh kalon nëpër një vend të tretë dhe Kosova e shton transportin.', checkBad:'Dy anët dallojnë për më shumë se gjysmën, prandaj lexoje madhësinë me kujdes.', agency:(a,b)=>`Agjencia e Statistikave publikon ${eur(a)} për ${D.last}, Eurostat ${eur(b)}. Ne përdorim Eurostat sepse e ka edhe peshën.`,
+  src:'Shiko numrat zyrtarë:', L:{eurostat:'vlera dhe pesha vjetore',sellers:'sipas vendit',months:'sipas muajit',peers:'vendet e ngjashme',mirror:'raportet e partnerëve',agency:'agjencia e statistikave'},
+  out:{climate:'Nuk rritet ose nuk jeton këtu, prandaj nuk merr pikë.',ground:'Del nga toka ose nga termocentrali, prandaj nuk merr pikë.',state:'Armët, monedhat dhe produktet e gjakut janë punë e shtetit, prandaj nuk marrin pikë.',vehicle:'Automjetet kërkojnë fabrika shumë më të mëdha se ky treg, prandaj nuk marrin pikë.',used:'Mallrat e përdorura dhe mbeturinat nuk prodhohen, prandaj nuk marrin pikë.'},
+  tested:'E provuam në të kaluarën', testLead:t=>`I renditëm produktet vetëm me të dhëna deri në 2019. Pastaj pamë cilat prej tyre Kosova i shiti vërtet shumë më tepër jashtë në 2023 deri 2025: së paku dyfish dhe së paku 250.000 euro më shumë në vit.`,
+  way:'50 të parat sipas', hits:'u vërtetuan', range:'kufijtë e mundshëm', w:{'our score':'Pikëve tona','largest imports first':'Importeve më të mëdha','largest exports first':'Eksporteve më të mëdha',chance:'Rastësisë'},
+  how:'Nga çka përbëhen pikët', points:'Pikë', sname:{size:'Sa blihet',steady:'Kërkesë e qëndrueshme',growth:'Rritja',cheap_per_kilo:'Transport i shtrenjtë',exports:'Tashmë shitet jashtë',related:'Mallra të ngjashme shiten jashtë',similar_countries:'E prodhojnë vende të ngjashme',near:'Blihet nga fqinjët'},
+  fresh:'Nga vijnë numrat', source:'Burimi', newest:'Më i riu', checked:'Kontrolluar', rows:'Numra', moved:'Numrat e parë dhe ata përfundimtarë', movedT:r=>`Agjencia i publikon muajt së pari dhe i korrigjon më vonë. Për ${r[0]} muajt dhanë ${bn(r[1])} miliardë euro, kurse viti përfundimtar thotë ${bn(r[2])} miliardë.`,
+  foot:'Pikët tregojnë ku takohen kërkesa dhe shenjat e aftësisë vendore. Ato nuk dinë asgjë për kostot, njohuritë ose lejet e tua dhe nuk janë këshillë investimi.', credit:'Për importet e zëvendësueshme në Kosovë punoi së pari FLOSSK me projektin MERIKS.'}}
+let D, lang = localStorage.gapLang || 'en', T = W[lang], view = {sort: 'fit', kind: '', shown: 50}
+const app = document.getElementById('app'), $ = s => app.querySelector(s)
+const esc = t => String(t).replace(/[&<>"]/g, c => `&#${c.charCodeAt()};`)
+const loc = () => lang === 'sq' ? 'de-DE' : 'en-GB'   // Albanian writes 1.234,5 like German
+const num = (v, d = 0) => v.toLocaleString(loc(), {maximumFractionDigits: d, minimumFractionDigits: d})
+const bn = v => num(v / 1e9, 2)
+const eur = v => v >= 1e6 ? (lang === 'sq' ? `${num(v / 1e6, 1)} milionë €` : `€${num(v / 1e6, 1)} million`) : v >= 1000 ? money(Math.round(v / 1000) * 1000, 0) : money(v, 0)
+const money = (v, d) => lang === 'sq' ? `${num(v, d)} €` : `€${num(v, d)}`
+const pc = v => `${num(v * 100, Math.abs(v) < .1 && v ? 1 : 0)}%`
+const avg3 = a => (a.at(-1) + a.at(-2) + a.at(-3)) / 3
+const price = p => { const v = p.price.at(-1) ?? null; return v === null ? '' : money(v, v < 100 ? 2 : 0) }
+const land = c => { const names = {XS: {en: 'Serbia', sq: 'Serbia'}, XK: {en: 'Kosovo', sq: 'Kosova'}, QU: {en: 'Not stated', sq: 'Pa të dhënë'}}
+  try { return names[c]?.[lang] || new Intl.DisplayNames([lang], {type: 'region'}).of(c) } catch { return c } }
+const monthName = m => new Date(2020, m - 1, 1).toLocaleDateString(lang === 'sq' ? 'sq' : 'en-GB', {month: 'long'})
+const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+const go = h => location.hash = h
+const ranked = () => D.products.filter(p => p.place).sort((a, b) => a.place - b.place)
+
+function find(q) {
+  q = plain(q.trim()); if (!q) return []
+  const words = q.split(/\s+/)
+  const rate = p => { const n = plain(p[lang]), o = plain(p.en + ' ' + p.sq), t = plain(p.text)
+    if (p.id === q) return 9
+    if (n === q) return 8
+    if (n.split(/\W+/).some(w => w === q)) return 7
+    if (n.startsWith(q)) return 6
+    if (words.every(w => n.includes(w))) return 5
+    if (words.every(w => o.includes(w))) return 4
+    const one = q.replace(/(es|s)$/, ''); if (one.length > 2 && o.includes(one)) return 3
+    return words.every(w => t.includes(w)) ? 1 : 0 }
+  return D.products.map(p => [rate(p), p]).filter(x => x[0]).sort((a, b) => b[0] - a[0] || b[1].size - a[1].size).slice(0, 7).map(x => x[1])
+}
+const search = () => `<form role="search"><input aria-label="${T.ask}" placeholder="${T.ask}" autocomplete="off"><button>${T.look}</button><div class="finds" hidden></div></form>`
+function wire() {
+  const f = $('form'); if (!f) return
+  const box = f.querySelector('.finds'), input = f.querySelector('input'); let hits = [], on = -1
+  const show = () => { hits = find(input.value); on = -1; box.hidden = !input.value.trim()
+    box.innerHTML = hits.map(p => `<button type="button" data-go="/p/${p.id}">${esc(p[lang])}<span>${eur(p.size)}</span></button>`).join('') || `<p style="padding:14px 20px">${T.none}</p>` }
+  input.oninput = show
+  input.onkeydown = e => { if (!['ArrowDown', 'ArrowUp'].includes(e.key) || !hits.length) return
+    e.preventDefault(); on = (on + (e.key === 'ArrowDown' ? 1 : -1) + hits.length) % hits.length
+    box.querySelectorAll('button').forEach((b, i) => b.classList.toggle('on', i === on)) }
+  f.onsubmit = e => { e.preventDefault(); show(); const p = hits[Math.max(on, 0)]; if (p) go('/p/' + p.id); else { box.hidden = !input.value.trim(); input.focus() } }
+}
+const nav = steel => `<nav class="${steel ? 'steel' : ''}"><button class="st" data-go="/">${T.home}</button><button class="link" data-go="/list">${T.list}</button><button class="link" data-go="/test">${T.test}</button><button class="link" data-lang>${T.other}</button></nav>`
+const foot = () => `<footer><p>${T.foot}</p><p>${T.credit.replace('MERIKS', '<a href="https://flossk.org/projects/most-easily-replaceable-imports-in-kosovo-meriks/" target="_blank" rel="noopener">MERIKS</a>')}</p></footer>`
+
+function start() {
+  const p = ranked()[0]
+  app.innerHTML = `<section id="start" class="steel">${nav()}<div class="mid"><h1 class="st">${T.title}</h1><p>${T.lead(D.total.at(-1))}</p>${search()}
+    <div class="also"><button class="link" data-go="/p/${p.id}">${T.example(esc(p[lang]))}</button><button class="link" data-go="/list">${T.list}</button></div></div></section>`
+}
+function list() {
+  let all = ranked(); const n = all.length
+  if (view.kind) all = all.filter(p => p.kind === view.kind)
+  if (view.sort === 'size') all.sort((a, b) => b.size - a.size)
+  if (view.sort === 'new') all = all.filter(p => avg3(p.sold) < 1e5)
+  const top = Math.max(...all.map(p => p.size), 1)
+  const opt = (v, t, c) => `<option value="${v}"${v === c ? ' selected' : ''}>${t}</option>`
+  app.innerHTML = `${nav(1)}<main><h2 class="st">${T.best}</h2><p class="under">${T.bestUnder(n)}</p>
+    <div class="tools"><label>${T.sort} <select data-set="sort">${['fit', 'size', 'new'].map(s => opt(s, T['s_' + s], view.sort)).join('')}</select></label>
+    <label>${T.kind} <select data-set="kind">${opt('', T.all, view.kind)}${Object.entries(T.kinds).filter(([k]) => k !== 'vehicles' || ranked().some(p => p.kind === k)).map(([k, t]) => opt(k, t, view.kind)).join('')}</select></label></div>
+    <div class="row heads"><span class="n"></span><span class="name">${T.product}</span><span class="lane">${T.year}</span><span class="fit">${T.fit}</span></div>
+    ${all.slice(0, view.shown).map((p, i) => `<button class="row" data-go="/p/${p.id}"><span class="n st">${i + 1}</span><span class="name">${esc(p[lang])}</span>
+      <span class="lane"><i class="box steel" style="width:${(78 * p.size / top).toFixed(1)}%"></i><span class="val">${eur(p.size)}</span></span><span class="fit st">${Math.round(p.score)}</span></button>`).join('')}
+    ${all.length > view.shown ? `<button class="more" data-more>${T.more}</button>` : ''}</main>${foot()}`
+}
+function chart(p) {
+  const w = 620, h = 210, n = D.years.length, step = w / n, top = Math.max(...p.eur, ...p.sold, 1)
+  const y = v => h * v / top
+  return `<svg class="years" viewBox="0 -24 ${w} ${h + 50}" role="img" aria-label="${T.years}">${D.years.map((t, i) => `<g><title>${t}: ${T.bought} ${eur(p.eur[i])}, ${T.soldK} ${eur(p.sold[i])}</title>
+    <rect x="${i * step}" y="${h - y(p.eur[i])}" width="${step * .52}" height="${y(p.eur[i])}" fill="var(--abroad)"/><rect x="${i * step + step * .54}" y="${h - y(p.sold[i])}" width="${step * .26}" height="${y(p.sold[i])}" fill="var(--home)"/>
+    ${i % 5 === 0 || i === n - 1 ? `<text x="${i * step}" y="${h + 21}">${t}</text>` : ''}</g>`).join('')}
+    <text x="${w}" y="${h - y(p.eur.at(-1)) - 8}" text-anchor="end">${eur(p.eur.at(-1))}</text></svg>
+    <p class="key"><span><i style="background:var(--abroad)"></i>${T.bought}</span><span><i style="background:var(--home)"></i>${T.soldK}</span></p>`
+}
+function why(p) {
+  const rows = D.signals.map((s, i) => ({s, got: D.points[i] * p.places[i], max: D.points[i], high: p.places[i] >= .5})).filter(r => r.max)
+  const draw = l => l.sort((a, b) => b.got - a.got).map(r => `<div class="why"><b class="st">${Math.round(r.got)}<small> ${T.of} ${r.max}</small></b><span>${T.sig[r.s](p, r.high)}</span></div>`).join('')
+  const pro = rows.filter(r => r.high), con = rows.filter(r => !r.high)
+  return `${pro.length ? `<h3 class="st">${T.pro}</h3>${draw(pro)}` : ''}${con.length ? `<h3 class="st gap">${T.con}</h3>${draw(con)}` : ''}`
+}
+function product(id) {
+  const p = D.products.find(x => x.id === id); if (!p) return go('/list')
+  const n = ranked().length, kilos = p.id === '2716' ? 0 : avg3(p.kg) / 1000, change = p.now[0] > 1e5 ? p.now[1] / p.now[0] - 1 : null
+  const links = ['eurostat', 'sellers', 'months', 'peers', 'mirror', 'agency'].map(k => `<a href="${D.links[k].replace('{code}', p.id)}" target="_blank" rel="noopener">${T.L[k]}</a>`).join(', ')
+  const y = p.grown && Object.keys(p.grown).at(-1)
+  app.innerHTML = `${nav(1)}<section class="side steel"><h1 class="st">${esc(p[lang])}</h1><p>${p.id} ${esc(p.text)}</p><div class="marks">
+      ${p.place ? `<div><b class="st">${Math.round(p.score)}</b>${T.m_fit}</div><div><b class="st">${p.place}</b>${T.m_place(n)}</div>` : ''}
+      <div><b class="st">${eur(p.size)}</b>${T.m_year}</div>${price(p) ? `<div><b class="st">${price(p)}</b>${T.m_price}</div>` : ''}${kilos ? `<div><b class="st">${num(kilos)}</b>${T.m_tons}</div>` : ''}</div></section>
+    <main><div class="cols"><section>${p.place ? why(p) : `<p>${T.out[p.out] || ''}</p>`}
+      ${p.made || p.grown ? `<h3 class="st gap home">${T.local}</h3>${p.grown ? `<p>${T.grown(p.grown[y], y, p.kg[D.years.indexOf(+y)] / 1000)}</p>` : ''}${p.made ? `<p>${T.made(p.made.map(m => m[0]).join(', '), Math.max(...p.made.map(m => m[1])))}</p>` : ''}` : ''}
+      </section><section><h3 class="st">${T.years}</h3>${chart(p)}${change !== null ? `<p style="margin-top:12px">${T.now(monthName(+D.newest.slice(5)), change >= 0 ? T.up(change) : T.down(-change))}</p>` : ''}
+      <h3 class="st gap">${T.who}</h3><table><tr><th>${T.country}</th><th class="r">${T.share}</th><th class="r">${T.perkilo}</th></tr>${p.sellers.map(([c, s, k]) => `<tr><td>${esc(land(c))}<i class="bar" style="width:${(100 * s / p.sellers[0][1]).toFixed(0)}%"></i></td><td class="r">${pc(s)}</td><td class="r">${k === null ? '' : money(k, k < 100 ? 2 : 0)}</td></tr>`).join('')}</table><p class="src">${T.whoUnder(D.last)}</p></section>
+      <section><h3 class="st">${T.fine}</h3><p class="under">${T.fineUnder}</p><table>${p.fine.map(([c, t, e]) => `<tr><td>${esc(t.length > 170 ? t.slice(0, 168).replace(/\s\S*$/, '') + '…' : t)}</td><td class="r">${eur(e)}</td></tr>`).join('')}</table></section>
+      <section><h3 class="st">${T.check}</h3>${p.mirror ? `<p>${T.checkT(...p.mirror)} ${p.mirror[0] < p.mirror[1] / 2 || p.mirror[0] > p.mirror[1] * 2 ? T.checkBad : T.checkNote}</p>` : ''}
+      ${p.agency !== null && Math.abs(p.agency - p.eur.at(-1)) > .05 * p.eur.at(-1) ? `<p style="margin-top:12px">${T.agency(p.agency, p.eur.at(-1))}</p>` : ''}<p style="margin-top:12px">${T.src} ${links}.</p></section></div></main>${foot()}`
+}
+function tested() {
+  const t = D.test, r = D.first_vs_final.at(-1)
+  const line = (k, h, g) => `<tr><td>${T.w[k]}</td><td class="r"><span class="st" style="font-size:26px">${h}</span></td><td class="r">${g}</td></tr>`
+  app.innerHTML = `${nav(1)}<main><h2 class="st">${T.tested}</h2><p class="under">${T.testLead()}</p><div class="cols"><section><table><tr><th>${T.way}</th><th class="r">${T.hits}</th><th class="r">${T.range}</th></tr>
+    ${Object.entries(t.ways).map(([k, v]) => line(k, v.hits, v.range.join('–'))).join('')}${line('chance', num(t.by_chance, 1), '')}</table></section>
+    <section><h3 class="st">${T.how}</h3><table><tr><th></th><th class="r">${T.points}</th></tr>${D.signals.map((s, i) => [s, D.points[i]]).sort((a, b) => b[1] - a[1]).map(([s, v]) => `<tr><td>${T.sname[s]}</td><td class="r">${v}</td></tr>`).join('')}</table></section></div>
+    <h3 class="st" style="margin-top:54px">${T.fresh}</h3><div class="scroll"><table><tr><th>${T.source}</th><th></th><th>${T.newest}</th><th>${T.checked}</th><th class="r">${T.rows}</th></tr>${D.health.map(h => `<tr><td><a href="${h.site}" target="_blank" rel="noopener">${esc(h.owner)}</a></td><td>${esc(h.what)}</td><td>${/\d/.test(h.newest) ? h.newest : ''}</td><td>${(h.checked || '').slice(0, 10)}</td><td class="r">${num(h.rows)}</td></tr>`).join('')}</table></div>
+    <h3 class="st gap">${T.moved}</h3><p class="under">${T.movedT(r)}</p></main>${foot()}`
+}
+function draw(keep) {
+  const [, a, b] = location.hash.slice(1).split('/')
+  document.documentElement.lang = lang
+  a === 'list' ? list() : a === 'p' ? product(b) : a === 'test' ? tested() : start()
+  wire(); if (!keep) scrollTo(0, 0)
+}
+app.onclick = e => { const b = e.target.closest('button'); if (!b) return
+  if (b.dataset.go) go(b.dataset.go)
+  if ('lang' in b.dataset) { lang = localStorage.gapLang = lang === 'en' ? 'sq' : 'en'; T = W[lang]; draw(true) }
+  if ('more' in b.dataset) { view.shown += 50; draw(true) } }
+app.onchange = e => { const k = e.target.dataset.set; if (k) { view[k] = e.target.value; view.shown = 50; draw(true) } }
+addEventListener('hashchange', () => draw())
+fetch('data.json').then(r => r.json()).then(d => { D = d; draw() })
+</script>
+</body>
+</html>
