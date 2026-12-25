@@ -1,0 +1,17 @@
+source: Eurostat Comext, table DS-059341
+site: https://ec.europa.eu/eurostat
+terms: 'Eurostat copyright policy: free reuse, also commercial, with credit (CC BY 4.0)'
+what: What other countries say they sold to Kosovo
+min_rows: 20000
+product_pattern: \d{4}
+must_have:
+- '1905'
+allowed:
+  partner:
+  - XK
+  flow:
+  - '2'
+  measure:
+  - VALUE_EUR
+  - QUANTITY_KG
+max_drop: 0.15

@@ -1,0 +1,16 @@
+version: 2
+models:
+  - name: product_year
+    columns:
+      - {name: product, data_tests: [not_null]}
+      - {name: year, data_tests: [not_null]}
+  - name: source_health
+    columns:
+      - {name: source, data_tests: [unique, not_null]}
+seeds:
+  - name: products
+    columns:
+      - {name: product, data_tests: [unique, not_null]}
+      - {name: name_en, data_tests: [unique, not_null]}
+      - {name: name_sq, data_tests: [unique, not_null]}
+      - {name: kind, data_tests: [{accepted_values: {arguments: {values: [food, materials, chemistry, plastic, clothes, wood, metal, machines, vehicles, home, other]}}}]}

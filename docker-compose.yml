@@ -1,0 +1,37 @@
+# The whole pipeline: Postgres keeps the tables, Airflow runs the steps once a week. Start it with: python up.py
+name: import-gap
+services:
+  db:
+    image: postgres:17
+    container_name: import-gap-db
+    environment: {POSTGRES_USER: gap, POSTGRES_PASSWORD: gap, POSTGRES_DB: gap}
+    ports: ["127.0.0.1:5460:5432"]
+    volumes: ["import-gap-db:/var/lib/postgresql/data"]
+    mem_limit: 1g
+    cpus: 2
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U gap && psql -U gap -c 'select 1'"], interval: 3s, retries: 30}
+  airflow:
+    build: .
+    image: import-gap-airflow
+    container_name: import-gap-airflow
+    depends_on: {db: {condition: service_healthy}}
+    environment:
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://gap:gap@db/airflow
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/gap/dags
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "true"
+      AIRFLOW__CORE__PARALLELISM: "3"
+      AIRFLOW__DAG_PROCESSOR__REFRESH_INTERVAL: "30"
+      AIRFLOW__API__WORKERS: "1"
+      IMPORT_GAP_DB: postgresql://gap:gap@db/gap
+      IMPORT_GAP_DB_HOST: db
+      IMPORT_GAP_DB_PORT: "5432"
+      IMPORT_GAP_DATA: /opt/gap/data
+    ports: ["127.0.0.1:8042:8080"]   # this laptop only: there is no password
+    volumes: ["./:/opt/gap"]
+    working_dir: /opt/gap
+    mem_limit: 3g
+    cpus: 3
+    command: bash -c "airflow db migrate && exec airflow standalone"
+volumes:
+  import-gap-db:

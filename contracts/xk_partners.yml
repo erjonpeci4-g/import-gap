@@ -1,0 +1,17 @@
+source: Eurostat Comext, table DS-059341
+site: https://ec.europa.eu/eurostat
+terms: 'Eurostat copyright policy: free reuse, also commercial, with credit (CC BY 4.0)'
+what: Kosovo's imports by selling country, value and weight
+min_rows: 20000
+product_pattern: \d{4}
+must_have:
+- '1905'
+allowed:
+  reporter:
+  - XK
+  flow:
+  - '1'
+  measure:
+  - VALUE_EUR
+  - QUANTITY_KG
+max_drop: 0.15

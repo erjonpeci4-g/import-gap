@@ -1,0 +1,14 @@
+source: Kosovo Agency of Statistics (ASKdata)
+site: https://askdata.rks-gov.net
+terms: Official statistics, free to reuse with credit to the agency
+what: Imports by 4-digit product and year, value only
+min_rows: 19000
+product_pattern: \d{4}
+must_have:
+- '1905'
+- '2201'
+- '8703'
+allowed:
+  flow:
+  - '1'
+max_drop: 0.15

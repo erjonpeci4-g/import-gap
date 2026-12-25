@@ -1,0 +1,5 @@
+import_gap:
+  target: main
+  outputs:
+    main: {type: postgres, host: "{{ env_var('IMPORT_GAP_DB_HOST', '127.0.0.1') }}", port: "{{ env_var('IMPORT_GAP_DB_PORT', '5460') | int }}",
+           user: gap, password: gap, dbname: gap, schema: gap, threads: 3}

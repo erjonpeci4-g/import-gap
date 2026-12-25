@@ -1,0 +1,11 @@
+.venv*/
+__pycache__/
+*.pyc
+data/
+dist/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/
+.pytest_cache/
+app/import-gap.log

@@ -1,0 +1,22 @@
+source: Eurostat Comext, table DS-059341
+site: https://ec.europa.eu/eurostat
+terms: 'Eurostat copyright policy: free reuse, also commercial, with credit (CC BY 4.0)'
+what: What six small countries nearby sell and buy, by 4-digit product
+min_rows: 1000
+product_pattern: \d{4}
+allowed:
+  reporter:
+  - AL
+  - MK
+  - ME
+  - BA
+  - MD
+  - GE
+  partner:
+  - WORLD
+  flow:
+  - '1'
+  - '2'
+  measure:
+  - VALUE_EUR
+max_drop: 0.15

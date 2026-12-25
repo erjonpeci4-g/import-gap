@@ -1,0 +1,13 @@
+source: Kosovo Agency of Statistics (ASKdata)
+site: https://askdata.rks-gov.net
+terms: Official statistics, free to reuse with credit to the agency
+what: First monthly exports by chapter
+min_rows: 19000
+product_pattern: \d{2}
+must_have:
+- '01'
+- '97'
+allowed:
+  flow:
+  - '2'
+max_drop: 0.15

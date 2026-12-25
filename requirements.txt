@@ -1,0 +1,7 @@
+requests==2.*
+psycopg[binary]==3.*
+PyYAML==6.*
+numpy==2.*
+dbt-core==1.12.8
+dbt-postgres==1.11.0
+pytest==9.*

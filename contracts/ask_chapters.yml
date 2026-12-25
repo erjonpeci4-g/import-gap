@@ -1,0 +1,14 @@
+source: Kosovo Agency of Statistics (ASKdata)
+site: https://askdata.rks-gov.net
+terms: Official statistics, free to reuse with credit to the agency
+what: Final yearly trade by 2-digit chapter
+min_rows: 2900
+product_pattern: \d{2}
+must_have:
+- '01'
+- '97'
+allowed:
+  flow:
+  - '1'
+  - '2'
+max_drop: 0.15

@@ -1,0 +1,11 @@
+source: Kosovo Agency of Statistics (ASKdata)
+site: https://askdata.rks-gov.net
+terms: Official statistics, free to reuse with credit to the agency
+what: Monthly imports by country
+min_rows: 40000
+must_have:
+- TOTAL
+allowed:
+  flow:
+  - '1'
+max_drop: 0.15
