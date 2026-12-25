@@ -1,0 +1,39 @@
+# Same steps as Airflow, for when the laptop is off. About 5 minutes a week.
+name: weekly update
+on:
+  schedule: [{cron: "0 5 * * 1"}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: weekly
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IMPORT_GAP_DB: postgresql://gap:gap@127.0.0.1:5460/gap
+      GH_TOKEN: ${{ github.token }}
+    services:
+      db:
+        image: postgres:17
+        env: {POSTGRES_USER: gap, POSTGRES_PASSWORD: gap, POSTGRES_DB: gap}
+        ports: ["5460:5432"]
+        options: --health-cmd "pg_isready -U gap" --health-interval 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt
+      - run: python -m pytest -q tests
+      - name: Bring back every earlier version of the official files
+        run: gh release download snapshots -p snapshots.tar && mkdir -p data && tar xf snapshots.tar -C data
+      - run: python -m pipeline.fetch
+      - name: Keep the snapshots, also when a later step fails
+        run: tar cf snapshots.tar -C data snapshots && gh release upload snapshots snapshots.tar --clobber
+      - run: python -m pipeline.load
+      - run: python -m pipeline.model
+      - run: python -m pipeline.rank
+      - run: python -m pipeline.publish
+      - name: Save the new data file
+        run: |
+          git config user.name "import-gap update" && git config user.email "actions@users.noreply.github.com"
+          git add app/data.json && (git diff --cached --quiet || (git commit -m "Weekly data update" && git push))

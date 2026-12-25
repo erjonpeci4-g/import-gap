@@ -34,5 +34,353 @@
    "hits": 20.4,
    "average_precision": 0.345
   }
+ },
+ "test": {
+  "products": 342,
+  "came_true": 128,
+  "by_chance": 18.7,
+  "ways": {
+   "our score": {
+    "hits": 36,
+    "average_precision": 0.687,
+    "range": [
+     30,
+     42
+    ]
+   },
+   "largest imports first": {
+    "hits": 34,
+    "average_precision": 0.631,
+    "range": [
+     28,
+     41
+    ],
+    "ours_minus_this": [
+     -6,
+     9
+    ]
+   },
+   "largest exports first": {
+    "hits": 30,
+    "average_precision": 0.601,
+    "range": [
+     23,
+     37
+    ],
+    "ours_minus_this": [
+     0,
+     12
+    ]
+   }
+  },
+  "barely_exported_before": {
+   "products": 197,
+   "came_true": 40,
+   "our score": 19,
+   "largest imports first": 24,
+   "largest exports first": 19
+  },
+  "top": [
+   {
+    "product": "2202",
+    "came_true": true,
+    "exports_before": 12796592,
+    "exports_later": 45018190
+   },
+   {
+    "product": "9403",
+    "came_true": true,
+    "exports_before": 8210834,
+    "exports_later": 41741490
+   },
+   {
+    "product": "0709",
+    "came_true": true,
+    "exports_before": 1253319,
+    "exports_later": 7026798
+   },
+   {
+    "product": "3214",
+    "came_true": true,
+    "exports_before": 1364885,
+    "exports_later": 7706229
+   },
+   {
+    "product": "7308",
+    "came_true": true,
+    "exports_before": 3891027,
+    "exports_later": 32248204
+   },
+   {
+    "product": "9401",
+    "came_true": true,
+    "exports_before": 1464717,
+    "exports_later": 7039452
+   },
+   {
+    "product": "3923",
+    "came_true": false,
+    "exports_before": 11267337,
+    "exports_later": 16817533
+   },
+   {
+    "product": "4407",
+    "came_true": true,
+    "exports_before": 496619,
+    "exports_later": 1743188
+   },
+   {
+    "product": "2203",
+    "came_true": false,
+    "exports_before": 8666601,
+    "exports_later": 11036620
+   },
+   {
+    "product": "2201",
+    "came_true": true,
+    "exports_before": 773040,
+    "exports_later": 2807141
+   },
+   {
+    "product": "2005",
+    "came_true": true,
+    "exports_before": 1319506,
+    "exports_later": 5806784
+   },
+   {
+    "product": "3925",
+    "came_true": true,
+    "exports_before": 11756531,
+    "exports_later": 53666714
+   },
+   {
+    "product": "9404",
+    "came_true": true,
+    "exports_before": 1788363,
+    "exports_later": 51632545
+   },
+   {
+    "product": "7314",
+    "came_true": true,
+    "exports_before": 2222906,
+    "exports_later": 16161908
+   },
+   {
+    "product": "2204",
+    "came_true": false,
+    "exports_before": 4224203,
+    "exports_later": 4661507
+   },
+   {
+    "product": "1905",
+    "came_true": true,
+    "exports_before": 1268896,
+    "exports_later": 3801543
+   },
+   {
+    "product": "4819",
+    "came_true": true,
+    "exports_before": 1499833,
+    "exports_later": 3374801
+   },
+   {
+    "product": "1512",
+    "came_true": true,
+    "exports_before": 572777,
+    "exports_later": 5678100
+   },
+   {
+    "product": "7306",
+    "came_true": true,
+    "exports_before": 11859157,
+    "exports_later": 31669911
+   },
+   {
+    "product": "7610",
+    "came_true": true,
+    "exports_before": 4608431,
+    "exports_later": 20274390
+   },
+   {
+    "product": "6802",
+    "came_true": true,
+    "exports_before": 1014047,
+    "exports_later": 3130412
+   },
+   {
+    "product": "2001",
+    "came_true": false,
+    "exports_before": 1716307,
+    "exports_later": 3313379
+   },
+   {
+    "product": "7208",
+    "came_true": true,
+    "exports_before": 441144,
+    "exports_later": 933892
+   },
+   {
+    "product": "4418",
+    "came_true": true,
+    "exports_before": 2284307,
+    "exports_later": 9975442
+   },
+   {
+    "product": "3920",
+    "came_true": false,
+    "exports_before": 3026223,
+    "exports_later": 5039456
+   },
+   {
+    "product": "0403",
+    "came_true": true,
+    "exports_before": 434434,
+    "exports_later": 1162647
+   },
+   {
+    "product": "1704",
+    "came_true": true,
+    "exports_before": 682055,
+    "exports_later": 1683358
+   },
+   {
+    "product": "0810",
+    "came_true": false,
+    "exports_before": 4603473,
+    "exports_later": 2726170
+   },
+   {
+    "product": "0602",
+    "came_true": false,
+    "exports_before": 452502,
+    "exports_later": 611389
+   },
+   {
+    "product": "1601",
+    "came_true": true,
+    "exports_before": 715383,
+    "exports_later": 1507668
+   },
+   {
+    "product": "7217",
+    "came_true": true,
+    "exports_before": 740703,
+    "exports_later": 1596514
+   },
+   {
+    "product": "8507",
+    "came_true": true,
+    "exports_before": 513434,
+    "exports_later": 1123350
+   },
+   {
+    "product": "2007",
+    "came_true": true,
+    "exports_before": 1094593,
+    "exports_later": 2297442
+   },
+   {
+    "product": "3004",
+    "came_true": false,
+    "exports_before": 1096612,
+    "exports_later": 1363044
+   },
+   {
+    "product": "4401",
+    "came_true": false,
+    "exports_before": 172296,
+    "exports_later": 377710
+   },
+   {
+    "product": "8708",
+    "came_true": true,
+    "exports_before": 1130421,
+    "exports_later": 2401014
+   },
+   {
+    "product": "0702",
+    "came_true": true,
+    "exports_before": 139666,
+    "exports_later": 1346849
+   },
+   {
+    "product": "7216",
+    "came_true": false,
+    "exports_before": 350166,
+    "exports_later": 590406
+   },
+   {
+    "product": "7326",
+    "came_true": true,
+    "exports_before": 959633,
+    "exports_later": 5848921
+   },
+   {
+    "product": "3917",
+    "came_true": false,
+    "exports_before": 2471245,
+    "exports_later": 4846100
+   },
+   {
+    "product": "6402",
+    "came_true": false,
+    "exports_before": 1180337,
+    "exports_later": 1848741
+   },
+   {
+    "product": "8431",
+    "came_true": false,
+    "exports_before": 962158,
+    "exports_later": 729999
+   },
+   {
+    "product": "2009",
+    "came_true": true,
+    "exports_before": 393632,
+    "exports_later": 2509961
+   },
+   {
+    "product": "7210",
+    "came_true": true,
+    "exports_before": 207638,
+    "exports_later": 551805
+   },
+   {
+    "product": "3921",
+    "came_true": true,
+    "exports_before": 7230977,
+    "exports_later": 20646897
+   },
+   {
+    "product": "1806",
+    "came_true": false,
+    "exports_before": 1829283,
+    "exports_later": 3517930
+   },
+   {
+    "product": "2523",
+    "came_true": true,
+    "exports_before": 80053,
+    "exports_later": 648704
+   },
+   {
+    "product": "3924",
+    "came_true": true,
+    "exports_before": 485792,
+    "exports_later": 1441975
+   },
+   {
+    "product": "6203",
+    "came_true": true,
+    "exports_before": 336231,
+    "exports_later": 1815398
+   },
+   {
+    "product": "0901",
+    "came_true": true,
+    "exports_before": 3077763,
+    "exports_later": 7448508
+   }
+  ]
  }
 }
